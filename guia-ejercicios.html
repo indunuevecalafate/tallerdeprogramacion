@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía de ejercicios · Taller de Programación 3° · Febrero</title>
+<meta name="description" content="54 ejercicios por nivel, un desafío final y las respuestas al pie para autocorregirte.">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="css/guias.css">
+<script src="js/guias.js" defer></script>
+</head>
+<body data-key="ejercicios">
+<a class="salto" href="#contenido">Saltar al contenido</a>
+<header class="top">
+  <a class="marca" href="index.html"><img src="assets/logo.png" alt="" width="34" height="34"><span>Programación 3° ACPI</span></a>
+  <nav aria-label="Guías"><a href="guia-estudio.html">Guía de estudio</a><a href="guia-ejercicios.html" aria-current="page">Guía de ejercicios</a><a href="guia-familias.html">Guía para familias</a></nav>
+</header>
+<div class="layout">
+  <aside class="indice" aria-label="Índice">
+    <details open><summary>En esta guía</summary><ol><li><a href="#como-usar-esta-guia">Cómo usar esta guía</a></li><li><a href="#bloque-1-algoritmos-software-libre-y-especificacion">Bloque 1: algoritmos, software libre y especificación</a></li><li><a href="#bloque-2-variables-tipos-operadores-y-expresiones">Bloque 2: variables, tipos, operadores y expresiones</a></li><li><a href="#bloque-3-seleccion-e-iteracion">Bloque 3: selección e iteración</a></li><li><a href="#bloque-4-arreglos">Bloque 4: arreglos</a></li><li><a href="#bloque-5-funciones-parametros-y-modularizacion">Bloque 5: funciones, parámetros y modularización</a></li><li><a href="#bloque-6-recursion-y-funciones-sobre-listas">Bloque 6: recursión y funciones sobre listas</a></li><li><a href="#bloque-7-arduino-con-python">Bloque 7: Arduino con Python</a></li><li><a href="#bloque-8-objetos-clases-y-herencia">Bloque 8: objetos, clases y herencia</a></li><li><a href="#desafio-final-integrador">Desafío final integrador</a></li><li><a href="#respuestas">Respuestas y pistas</a></li></ol></details>
+  </aside>
+  <main id="contenido">
+    <p class="kicker">Para practicar · Taller de Programación 3° · Febrero</p>
+    <h1>Guía de ejercicios</h1>
+    <p class="bajada">54 ejercicios por nivel, un desafío final y las respuestas al pie para autocorregirte.</p>
+    <div class="acciones"><button type="button" id="imprimir" class="btn">Imprimir o guardar en PDF</button></div>
+    <h2 id="como-usar-esta-guia">Cómo usar esta guía</h2>
+<p>Esta guía tiene 54 ejercicios más un desafío final, ordenados por tema en 8 bloques que siguen las misiones de la <a href="guia-estudio.html">Guía de estudio</a>.</p>
+<p><strong>Niveles</strong></p>
+<ul>
+<li><strong>★ Calentamiento:</strong> entender y aplicar una idea.</li>
+<li><strong>★★ Práctica:</strong> escribir o resolver algo propio.</li>
+<li><strong>★★★ Desafío:</strong> combinar varias ideas.</li>
+</ul>
+<p><strong>Dónde se resuelve</strong></p>
+<ul>
+<li><strong>[Papel]</strong> se hace con lápiz, como en una evaluación escrita.</li>
+<li><strong>[PC]</strong> se escribe y se prueba en la computadora.</li>
+</ul>
+<p><strong>Cómo sacarles provecho</strong></p>
+<ol>
+<li>Hacé primero los ★ del bloque, después los ★★ y por último los ★★★.</li>
+<li>Intentá cada ejercicio sin mirar la teoría ni las respuestas. Equivocarte entrenando es parte del trabajo.</li>
+<li>Las respuestas están al final. Mirá solo después de haberlo intentado, y compará con tu solución.</li>
+<li>Cuando resuelvas sin ayuda todos los ★ y la mayoría de los ★★ de un bloque, estás listo para ese tema.</li>
+</ol>
+<h2 id="bloque-1-algoritmos-software-libre-y-especificacion">Bloque 1: algoritmos, software libre y especificación</h2>
+<p><span class="ej"><b class="n">1.1</b><i class="niv n1" title="Nivel 1 de 3">★</i><em class="d papel">Papel</em></span> Estos pasos para preparar un mate están desordenados. Ordenalos: a) Cebar el agua caliente, b) Poner yerba en el mate, c) Calentar el agua, d) Tomar el mate, e) Llenar la pava con agua.</p>
+<p><span class="ej"><b class="n">1.2</b><i class="niv n1" title="Nivel 1 de 3">★</i><em class="d papel">Papel</em></span> Decí si es verdadero o falso:</p>
+<ul>
+<li>a) Un algoritmo puede tener pasos ambiguos.</li>
+<li>b) Un algoritmo debe terminar en una cantidad finita de pasos.</li>
+<li>c) Dos algoritmos distintos pueden resolver el mismo problema.</li>
+<li>d) Un algoritmo es exactamente lo mismo que un programa.</li>
+</ul>
+<p><span class="ej"><b class="n">1.3</b><i class="niv n1" title="Nivel 1 de 3">★</i><em class="d papel">Papel</em></span> Clasificá como software libre o propietario: Python, Windows, Linux, Microsoft Office, Arduino IDE, Photoshop, LibreOffice, Node-RED. Después contestá: ¿qué ventaja tiene para una escuela usar software libre?</p>
+<p><span class="ej"><b class="n">1.4</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d papel">Papel</em></span> Escribí la precondición y la postcondición de cada una:</p>
+<ul>
+<li>a) <code>mayor(a, b)</code>, que devuelve el mayor de dos números.</li>
+<li>b) <code>retirar(saldo, monto)</code>, que descuenta dinero de una cuenta.</li>
+<li>c) <code>dividir(a, b)</code>, que divide dos números.</li>
+</ul>
+<p><span class="ej"><b class="n">1.5</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d papel">Papel</em></span> Escribí en seudocódigo un algoritmo que pida tres notas, calcule el promedio y muestre «Aprobado» si es 6 o más, o «Desaprobado» si es menos.</p>
+<p><span class="ej"><b class="n">1.6</b><i class="niv n3" title="Nivel 3 de 3">★★★</i><em class="d papel">Papel</em></span> Para un control de acceso a un quirófano, escribí precondición y postcondición de:</p>
+<ul>
+<li>a) <code>validar_pin(ingresado, correcto)</code>, que dice si el PIN ingresado coincide.</li>
+<li>b) <code>puede_intentar(intentos)</code>, que dice si todavía quedan intentos, sabiendo que el máximo son 3.</li>
+</ul>
+<h2 id="bloque-2-variables-tipos-operadores-y-expresiones">Bloque 2: variables, tipos, operadores y expresiones</h2>
+<p><span class="ej"><b class="n">2.1</b><i class="niv n1" title="Nivel 1 de 3">★</i><em class="d papel">Papel</em></span> Indicá el tipo de dato (<code>int</code>, <code>float</code>, <code>str</code> o <code>bool</code>) de cada valor: <code>7</code>, <code>7.0</code>, <code>'7'</code>, <code>True</code>, <code>'True'</code>, <code>3.14</code>, <code>-2</code>, <code>'hola'</code>.</p>
+<p><span class="ej"><b class="n">2.2</b><i class="niv n1" title="Nivel 1 de 3">★</i><em class="d papel">Papel</em></span> Calculá: <code>17 // 5</code>, <code>17 % 5</code>, <code>2 ** 3</code>, <code>10 / 4</code>, <code>7 + 3 * 2</code>, <code>(7 + 3) * 2</code>.</p>
+<p><span class="ej"><b class="n">2.3</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d papel">Papel</em></span> Hacé la traza de estado y escribí el valor final de <code>a</code> y de <code>b</code>:</p>
+<div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">a = 4
+b = a + 2
+a = b * 2
+b = b - a
+</code></pre></div>
+<p><span class="ej"><b class="n">2.4</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d papel">Papel</em></span> Con <code>x = 8</code>, ¿da <code>True</code> o <code>False</code> cada expresión? <code>x &gt; 5 and x &lt; 10</code>, <code>x == 8 or x == 9</code>, <code>not (x &gt; 5)</code>, <code>x % 2 == 0</code>, <code>x &gt; 10 or x &lt; 3</code>.</p>
+<p><span class="ej"><b class="n">2.5</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d pc">PC</em></span> Con <code>segundos = 5000</code>, mostrá cuántas horas, minutos y segundos son, usando <code>//</code> y <code>%</code>.</p>
+<p><span class="ej"><b class="n">2.6</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d papel">Papel</em></span> Encontrá el error de cada línea y corregilo:</p>
+<ul>
+<li>a) <code>edad = input('Edad: ')</code> y después <code>print(edad + 1)</code>.</li>
+<li>b) <code>if x = 3:</code></li>
+<li>c) <code>5 = numero</code></li>
+</ul>
+<p><span class="ej"><b class="n">2.7</b><i class="niv n3" title="Nivel 3 de 3">★★★</i><em class="d pc">PC</em></span> Con <code>a = 3</code> y <code>b = 9</code>, intercambiá los valores para que <code>a</code> quede en 9 y <code>b</code> en 3, sin perder ningún dato. Pista: necesitás una variable auxiliar.</p>
+<h2 id="bloque-3-seleccion-e-iteracion">Bloque 3: selección e iteración</h2>
+<p><span class="ej"><b class="n">3.1</b><i class="niv n1" title="Nivel 1 de 3">★</i><em class="d papel">Papel</em></span> ¿Qué imprime este programa?</p>
+<div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">temp = 31
+if temp &gt; 35:
+    print('Peligro')
+elif temp &gt; 28:
+    print('Calor')
+else:
+    print('Normal')
+</code></pre></div>
+<p><span class="ej"><b class="n">3.2</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d pc">PC</em></span> Con <code>nivel = 45</code> (porcentaje de un tanque), mostrá <code>VACIO: bomba ON</code> si es menor que 20, <code>NORMAL</code> si está entre 20 y 79, y <code>LLENO: bomba OFF</code> si es 80 o más. Probá con 10, 20, 79, 80 y 95.</p>
+<p><span class="ej"><b class="n">3.3</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d pc">PC</em></span> Dada una nota del 1 al 10, mostrá <code>Desaprobado</code> si es menor que 6, <code>Aprobado</code> de 6 a 7, <code>Muy bueno</code> de 8 a 9 y <code>Excelente</code> si es 10.</p>
+<p><span class="ej"><b class="n">3.4</b><i class="niv n1" title="Nivel 1 de 3">★</i><em class="d papel">Papel</em></span> ¿Qué imprime?</p>
+<div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">for i in range(2, 12, 3):
+    print(i)
+</code></pre></div>
+<p><span class="ej"><b class="n">3.5</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d pc">PC</em></span> Mostrá la tabla del 7 (de <code>7 x 1</code> a <code>7 x 10</code>) con un <code>for</code>. Después calculá la suma de los números del 1 al 100 con un <code>while</code>.</p>
+<p><span class="ej"><b class="n">3.6</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d papel">Papel</em></span> Hacé la prueba de escritorio y decí qué imprime:</p>
+<div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">n = 5
+suma = 0
+while n &gt; 0:
+    suma = suma + n
+    n = n - 2
+print(suma)
+</code></pre></div>
+<p><span class="ej"><b class="n">3.7</b><i class="niv n3" title="Nivel 3 de 3">★★★</i><em class="d pc">PC</em></span> Control de acceso: la clave es <code>'1234'</code>. Pedí la clave con <code>input()</code> hasta 3 veces. Si acierta, mostrá <code>Acceso concedido</code> y cortá; si falla las 3 veces, mostrá <code>Bloqueado</code>.</p>
+<p><span class="ej"><b class="n">3.8</b><i class="niv n3" title="Nivel 3 de 3">★★★</i><em class="d pc">PC</em></span> Contá cuántos números pares hay entre 1 y 50, y cuántos múltiplos de 3.</p>
+<h2 id="bloque-4-arreglos">Bloque 4: arreglos</h2>
+<p><span class="ej"><b class="n">4.1</b><i class="niv n1" title="Nivel 1 de 3">★</i><em class="d papel">Papel</em></span> Con <code>temps = [22, 31, 18, 30, 27]</code>, ¿qué valor da cada expresión? <code>temps[0]</code>, <code>temps[-1]</code>, <code>len(temps)</code>, <code>temps[1:3]</code>, <code>temps[2] + temps[4]</code>.</p>
+<p><span class="ej"><b class="n">4.2</b><i class="niv n1" title="Nivel 1 de 3">★</i><em class="d papel">Papel</em></span> Con <code>datos = [5, 3, 8]</code>, escribí cómo queda la lista después de cada línea, una tras otra: <code>datos.append(1)</code>, <code>datos.remove(3)</code>, <code>datos[0] = 10</code>.</p>
+<p><span class="ej"><b class="n">4.3</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d pc">PC</em></span> Recorré <code>temps</code> e imprimí cada elemento con su posición, con el formato <code>Posición 0: 22</code>.</p>
+<p><span class="ej"><b class="n">4.4</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d pc">PC</em></span> Sin usar <code>sum</code>, <code>max</code> ni <code>min</code>, calculá el promedio, el mayor y el menor de <code>[7, 4, 9, 6, 10]</code>.</p>
+<p><span class="ej"><b class="n">4.5</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d pc">PC</em></span> Contá cuántas temperaturas de <code>temps</code> son mayores que 25.</p>
+<p><span class="ej"><b class="n">4.6</b><i class="niv n3" title="Nivel 3 de 3">★★★</i><em class="d pc">PC</em></span> Dada una lista y un valor, mostrá la posición en que está el valor, o <code>-1</code> si no está. Probá con <code>[4, 8, 15, 16]</code> buscando el 15 y buscando el 7.</p>
+<p><span class="ej"><b class="n">4.7</b><i class="niv n3" title="Nivel 3 de 3">★★★</i><em class="d pc">PC</em></span> Invertí una lista sin usar <code>reverse()</code> ni <code>[::-1]</code>: <code>[1, 2, 3, 4]</code> debe quedar <code>[4, 3, 2, 1]</code>. Pista: recorré la original y armá una lista nueva.</p>
+<h2 id="bloque-5-funciones-parametros-y-modularizacion">Bloque 5: funciones, parámetros y modularización</h2>
+<p><span class="ej"><b class="n">5.1</b><i class="niv n1" title="Nivel 1 de 3">★</i><em class="d papel">Papel</em></span> ¿Qué imprime este programa?</p>
+<div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">def doble(x):
+    return x * 2
+
+print(doble(doble(3)))
+</code></pre></div>
+<p><span class="ej"><b class="n">5.2</b><i class="niv n1" title="Nivel 1 de 3">★</i><em class="d papel">Papel</em></span> ¿Qué valor queda en <code>x</code> y cuál en <code>y</code>? Explicá la diferencia entre las dos funciones.</p>
+<div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">def suma_a(a, b):
+    print(a + b)
+
+def suma_b(a, b):
+    return a + b
+
+x = suma_a(2, 3)
+y = suma_b(2, 3)
+</code></pre></div>
+<p><span class="ej"><b class="n">5.3</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d pc">PC</em></span> Escribí estas funciones y probalas:</p>
+<ul>
+<li>a) <code>es_par(n)</code>, que devuelve <code>True</code> si <code>n</code> es par.</li>
+<li>b) <code>celsius_a_fahrenheit(c)</code>, con la fórmula <code>F = C * 9 / 5 + 32</code>.</li>
+<li>c) <code>promedio(lista)</code>, que devuelve el promedio de una lista de números.</li>
+</ul>
+<p><span class="ej"><b class="n">5.4</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d papel">Papel</em></span> Pasaje de parámetros: ¿qué imprime? ¿Por qué <code>n</code> no cambió y la lista sí?</p>
+<div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">def cambiar(numero, lista):
+    numero = numero + 1
+    lista.append(99)
+
+n = 5
+l = [1, 2]
+cambiar(n, l)
+print(n, l)
+</code></pre></div>
+<p><span class="ej"><b class="n">5.5</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d pc">PC</em></span> Este programa está todo junto. Modularizalo con dos funciones, <code>estado_ventilador(temp)</code> (devuelve el texto) y <code>alerta_humedad(hum)</code> (devuelve <code>True</code> o <code>False</code>), y un programa principal que las use.</p>
+<div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">temp = 31
+if temp &gt; 28:
+    print('Ventilador ON')
+else:
+    print('Ventilador OFF')
+hum = 80
+if hum &gt; 70:
+    print('Alerta humedad')
+</code></pre></div>
+<p><span class="ej"><b class="n">5.6</b><i class="niv n3" title="Nivel 3 de 3">★★★</i><em class="d pc">PC</em></span> Escribí <code>maximo(lista)</code> sin usar <code>max</code>, y <code>es_primo(n)</code>, que devuelve <code>True</code> si <code>n</code> es mayor que 1 y solo es divisible por 1 y por sí mismo. Probá <code>es_primo</code> con 2, 9 y 13.</p>
+<h2 id="bloque-6-recursion-y-funciones-sobre-listas">Bloque 6: recursión y funciones sobre listas</h2>
+<p><span class="ej"><b class="n">6.1</b><i class="niv n1" title="Nivel 1 de 3">★</i><em class="d papel">Papel</em></span> En esta función, señalá el caso base y el caso recursivo. ¿Qué imprime <code>cuenta_regresiva(3)</code>?</p>
+<div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">def cuenta_regresiva(n):
+    if n == 0:
+        print('Despegue')
+    else:
+        print(n)
+        cuenta_regresiva(n - 1)
+</code></pre></div>
+<p><span class="ej"><b class="n">6.2</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d papel">Papel</em></span> Hacé la traza de <code>factorial(4)</code>, sabiendo que <code>factorial(n)</code> vale 1 si <code>n &lt;= 1</code>, y <code>n * factorial(n - 1)</code> en los demás casos.</p>
+<p><span class="ej"><b class="n">6.3</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d pc">PC</em></span> Escribí la función recursiva <code>potencia(base, exp)</code>, con <code>exp &gt;= 0</code>. Ayuda: <code>base ** 0</code> es 1, y <code>base ** exp</code> es <code>base * base ** (exp - 1)</code>. Probá <code>potencia(2, 5)</code>.</p>
+<p><span class="ej"><b class="n">6.4</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d pc">PC</em></span> Escribí la función recursiva <code>suma_lista(lista)</code> y probala con <code>[3, 5, 2]</code>.</p>
+<p><span class="ej"><b class="n">6.5</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d pc">PC</em></span> Con <code>nums = [1, 2, 3, 4, 5, 6]</code>, y usando <code>map</code>, <code>filter</code>, <code>lambda</code> o comprensiones, obtené: a) la lista de los dobles, b) solo los números pares, c) la suma de los cuadrados de los impares.</p>
+<p><span class="ej"><b class="n">6.6</b><i class="niv n3" title="Nivel 3 de 3">★★★</i><em class="d papel">Papel</em></span> Detective de errores: ¿qué falla en cada función y qué pasaría al ejecutarla?</p>
+<div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">def sumar_hasta(n):
+    return n + sumar_hasta(n - 1)
+
+def contar(n):
+    if n == 0:
+        return 0
+    return 1 + contar(n + 1)
+</code></pre></div>
+<p><span class="ej"><b class="n">6.7</b><i class="niv n3" title="Nivel 3 de 3">★★★</i><em class="d pc">PC</em></span> Escribí la función recursiva <code>contar_apariciones(lista, x)</code> que devuelve cuántas veces aparece <code>x</code> en la lista. Probá con <code>[1, 2, 1, 3, 1]</code> y <code>x = 1</code>.</p>
+<h2 id="bloque-7-arduino-con-python">Bloque 7: Arduino con Python</h2>
+<p><span class="ej"><b class="n">7.1</b><i class="niv n1" title="Nivel 1 de 3">★</i><em class="d papel">Papel</em></span> Ordená los pasos para encender un LED desde Python con PyFirmata: a) Crear el pin de salida con <code>get_pin</code>, b) Cargar <code>StandardFirmata</code> en el Arduino, c) Conectar el Arduino por USB, d) Escribir <code>led.write(1)</code>, e) Importar <code>pyfirmata</code> y crear la placa con <code>Arduino(puerto)</code>.</p>
+<p><span class="ej"><b class="n">7.2</b><i class="niv n1" title="Nivel 1 de 3">★</i><em class="d papel">Papel</em></span> Completá los espacios para prender un LED conectado al pin digital 13:</p>
+<div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">from pyfirmata import Arduino, util
+placa = Arduino('COM3')
+led = placa.get_pin('d:___:o')
+led.write(___)
+</code></pre></div>
+<p><span class="ej"><b class="n">7.3</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d papel">Papel</em></span> ¿Para qué sirve <code>util.Iterator(placa)</code> y qué pasa si te olvidás de iniciarlo cuando leés un sensor?</p>
+<p><span class="ej"><b class="n">7.4</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d pc">PC</em></span> Un sensor analógico conectado a A0 devuelve un valor entre 0 y 1. Escribí <code>a_temperatura(lectura)</code>, que lo convierta a una temperatura entre 0 y 50 grados, y <code>hace_calor(temp)</code>, que devuelva <code>True</code> si supera los 28 grados. Probá con 0.5 y con 0.7.</p>
+<p><span class="ej"><b class="n">7.5</b><i class="niv n3" title="Nivel 3 de 3">★★★</i><em class="d pc">PC</em></span> Semáforo con tres LEDs en los pines 8 (verde), 9 (amarillo) y 10 (rojo). Escribí una función <code>encender(solo_este)</code> que apague los tres y prenda solo uno, y un programa que haga verde 3 segundos, amarillo 1 segundo y rojo 3 segundos.</p>
+<p><span class="ej"><b class="n">7.6</b><i class="niv n3" title="Nivel 3 de 3">★★★</i><em class="d papel">Papel</em></span> Diseño de diagnóstico: el LED no enciende. Anotá, en orden, al menos 4 cosas que revisarías.</p>
+<h2 id="bloque-8-objetos-clases-y-herencia">Bloque 8: objetos, clases y herencia</h2>
+<p><span class="ej"><b class="n">8.1</b><i class="niv n1" title="Nivel 1 de 3">★</i><em class="d papel">Papel</em></span> Con tus palabras: ¿qué diferencia hay entre una clase y un objeto? Usá el ejemplo del molde de galletitas y de las galletitas.</p>
+<p><span class="ej"><b class="n">8.2</b><i class="niv n1" title="Nivel 1 de 3">★</i><em class="d papel">Papel</em></span> En la clase <code>Ventilador</code> de la guía de estudio, ¿cuáles son los atributos y cuáles los métodos? Y en <code>v1.encender()</code>, ¿cuál es el objeto, cuál el mensaje y cuál el método?</p>
+<p><span class="ej"><b class="n">8.3</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d papel">Papel</em></span> Hacé la traza y decí qué imprime:</p>
+<div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">class Ventilador:
+    def __init__(self, nombre):
+        self.nombre = nombre
+        self.velocidad = 0
+
+    def subir(self):
+        self.velocidad = self.velocidad + 1
+
+v1 = Ventilador('Sala')
+v2 = Ventilador('Cocina')
+v1.subir()
+v1.subir()
+v2.subir()
+print(v1.velocidad, v2.velocidad)
+</code></pre></div>
+<p><span class="ej"><b class="n">8.4</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d pc">PC</em></span> Escribí la clase <code>Sensor</code> con los atributos <code>nombre</code> y <code>valor</code> (que arranca en 0), el método <code>leer(nuevo_valor)</code> que actualiza el valor y el método <code>describir()</code> que devuelve un texto como <code>Temperatura: 25</code>. Creá dos sensores y probalos.</p>
+<p><span class="ej"><b class="n">8.5</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d pc">PC</em></span> Escribí la clase <code>Led</code> con el atributo <code>pin</code> y el atributo <code>encendido</code> (que arranca en <code>False</code>), y los métodos <code>prender()</code>, <code>apagar()</code> y <code>estado()</code>, que devuelve <code>'ON'</code> o <code>'OFF'</code>.</p>
+<p><span class="ej"><b class="n">8.6</b><i class="niv n3" title="Nivel 3 de 3">★★★</i><em class="d pc">PC</em></span> Escribí la clase madre <code>Dispositivo</code> (atributos <code>nombre</code> y <code>encendido</code>, métodos <code>encender()</code> y <code>apagar()</code>) y las clases hijas <code>Ventilador</code> (con el atributo <code>velocidad</code> y el método <code>subir_velocidad()</code>) y <code>Calefactor</code> (con el atributo <code>potencia</code>). Creá un objeto de cada hija y comprobá que ambos pueden encenderse.</p>
+<p><span class="ej"><b class="n">8.7</b><i class="niv n3" title="Nivel 3 de 3">★★★</i><em class="d pc">PC</em></span> Diseñá y programá la clase <code>Puerta</code> para un control de acceso: atributos <code>nombre</code>, <code>abierta</code> (arranca en <code>False</code>) e <code>intentos</code> (arranca en 0); métodos <code>abrir(pin_ingresado)</code>, que compara con el PIN <code>'1234'</code> y abre la puerta si coincide o suma un intento si no; <code>cerrar()</code>; y <code>bloqueada()</code>, que devuelve <code>True</code> cuando hubo 3 intentos fallidos.</p>
+<h2 id="desafio-final-integrador">Desafío final integrador</h2>
+<p><strong>Misión: el invernadero inteligente.</strong> Armá un programa que junte todo lo que aprendiste. Resolvelo en la computadora, y si tenés placa Arduino, conectalo de verdad.</p>
+<ol>
+<li><strong>Especificación (papel).</strong> Escribí la precondición y la postcondición de <code>decidir_ventilador(temp, humedad)</code>.</li>
+<li><strong>Funciones.</strong> Programá <code>decidir_ventilador(temp, humedad)</code>, que devuelve <code>True</code> si la temperatura supera 28 o la humedad supera 70.</li>
+<li><strong>Listas.</strong> Con la lista de lecturas <code>[24, 27, 31, 29, 22]</code>, calculá el promedio y la cantidad de lecturas que superan 28.</li>
+<li><strong>Recursión.</strong> Escribí <code>suma_recursiva(lista)</code> y usala para volver a calcular el promedio.</li>
+<li><strong>Objetos.</strong> Creá la clase <code>Invernadero</code> con los atributos <code>nombre</code> y <code>lecturas</code> (una lista), y los métodos <code>agregar(lectura)</code> y <code>promedio()</code>.</li>
+<li><strong>Hardware (opcional).</strong> Leé un sensor analógico con PyFirmata y prendé un LED cuando <code>decidir_ventilador</code> dé <code>True</code>.</li>
+<li><strong>Defensa oral.</strong> Explicá en voz alta qué hace cada parte y por qué la dividiste así.</li>
+</ol>
+<details class="respuestas" id="respuestas"><summary>Respuestas y pistas (mirá recién después de intentarlo)</summary>
+<p>Primero intentalo. Después compará con tu solución: si tu programa hace lo mismo, está bien aunque se vea distinto.</p>
+<h3 id="bloque-1">Bloque 1</h3>
+<ul>
+<li><strong>1.1</strong> Un orden válido: e, c, b, a, d. Puede haber otros.</li>
+<li><strong>1.2</strong> a) Falso. b) Verdadero. c) Verdadero. d) Falso: un programa es un algoritmo escrito en un lenguaje.</li>
+<li><strong>1.3</strong> Libres: Python, Linux, Arduino IDE, LibreOffice, Node-RED. Propietarios: Windows, Microsoft Office, Photoshop. Ventajas de la escuela: no paga licencias, puede instalarlo en todas las computadoras y los alumnos pueden estudiarlo y modificarlo.</li>
+<li><strong>1.4</strong> a) Pre: <code>a</code> y <code>b</code> son números. Post: devuelve el mayor de los dos. b) Pre: <code>0 &lt; monto &lt;= saldo</code>. Post: el saldo nuevo es <code>saldo - monto</code>. c) Pre: <code>b != 0</code>. Post: devuelve <code>a / b</code>.</li>
+<li><strong>1.5</strong> Un ejemplo: pedir n1, n2, n3; promedio = (n1 + n2 + n3) / 3; si promedio &gt;= 6 mostrar «Aprobado», si no mostrar «Desaprobado».</li>
+<li><strong>1.6</strong> a) Pre: ambos son textos de 4 dígitos. Post: devuelve <code>True</code> si y solo si son iguales. b) Pre: <code>intentos &gt;= 0</code>. Post: devuelve <code>True</code> si y solo si <code>intentos &lt; 3</code>.</li>
+</ul>
+<h3 id="bloque-2">Bloque 2</h3>
+<ul>
+<li><strong>2.1</strong> <code>int</code>, <code>float</code>, <code>str</code>, <code>bool</code>, <code>str</code>, <code>float</code>, <code>int</code>, <code>str</code>.</li>
+<li><strong>2.2</strong> 3, 2, 8, 2.5, 13, 20.</li>
+<li><strong>2.3</strong> a = 12 y b = -6. Traza: a=4; b=6; a=12; b=6-12=-6.</li>
+<li><strong>2.4</strong> <code>True</code>, <code>True</code>, <code>False</code>, <code>True</code>, <code>False</code>.</li>
+<li><strong>2.5</strong> 1 hora, 23 minutos y 20 segundos. Pista: <code>horas = segundos // 3600</code>, <code>resto = segundos % 3600</code>, <code>minutos = resto // 60</code>, <code>seg = resto % 60</code>.</li>
+<li><strong>2.6</strong> a) <code>input</code> devuelve texto: <code>int(edad) + 1</code>. b) Comparar se escribe con <code>==</code>. c) La variable va a la izquierda: <code>numero = 5</code>.</li>
+<li><strong>2.7</strong> <code>aux = a</code>, <code>a = b</code>, <code>b = aux</code>. También vale <code>a, b = b, a</code>.</li>
+</ul>
+<h3 id="bloque-3">Bloque 3</h3>
+<ul>
+<li><strong>3.1</strong> Calor.</li>
+<li><strong>3.2</strong> Modelo: <code>if nivel &lt; 20: print('VACIO: bomba ON')</code>, <code>elif nivel &lt; 80: print('NORMAL')</code>, <code>else: print('LLENO: bomba OFF')</code>. Con 10 da VACIO, con 20 y 79 da NORMAL, con 80 y 95 da LLENO.</li>
+<li><strong>3.3</strong> Modelo: <code>if nota &lt; 6</code>, <code>elif nota &lt;= 7</code>, <code>elif nota &lt;= 9</code>, <code>else</code>.</li>
+<li><strong>3.4</strong> 2, 5, 8 y 11.</li>
+<li><strong>3.5</strong> <code>for i in range(1, 11): print('7 x', i, '=', 7 * i)</code>. Para la suma: <code>n = 1</code>, <code>suma = 0</code>, <code>while n &lt;= 100: suma = suma + n; n = n + 1</code>. Da 5050.</li>
+<li><strong>3.6</strong> Imprime 9 (5 + 3 + 1).</li>
+<li><strong>3.7</strong> Modelo: <code>for intento in range(3): clave = input('Clave: ')</code>, <code>if clave == '1234': print('Acceso concedido'); break</code>, y al final <code>else: print('Bloqueado')</code> en el <code>for</code>. Otra forma: un <code>while</code> con contador.</li>
+<li><strong>3.8</strong> 25 pares y 16 múltiplos de 3. Pista: <code>n % 2 == 0</code> y <code>n % 3 == 0</code>.</li>
+</ul>
+<h3 id="bloque-4">Bloque 4</h3>
+<ul>
+<li><strong>4.1</strong> 22, 27, 5, <code>[31, 18]</code>, 45.</li>
+<li><strong>4.2</strong> <code>[5, 3, 8, 1]</code>, luego <code>[5, 8, 1]</code>, luego <code>[10, 8, 1]</code>.</li>
+<li><strong>4.3</strong> <code>for i in range(len(temps)): print('Posición', str(i) + ':', temps[i])</code>.</li>
+<li><strong>4.4</strong> Promedio 7.2, mayor 10, menor 4. Patrón: arrancá <code>mayor = lista[0]</code> y <code>menor = lista[0]</code> y recorré comparando.</li>
+<li><strong>4.5</strong> 3 (31, 30 y 27).</li>
+<li><strong>4.6</strong> Posición 2 para el 15 y -1 para el 7. Modelo: recorrer con <code>range(len(lista))</code>, y si <code>lista[i] == valor</code>, devolver <code>i</code>; al terminar el bucle, devolver -1.</li>
+<li><strong>4.7</strong> Modelo: <code>nueva = []</code>, <code>for x in lista: nueva.insert(0, x)</code>.</li>
+</ul>
+<h3 id="bloque-5">Bloque 5</h3>
+<ul>
+<li><strong>5.1</strong> 12.</li>
+<li><strong>5.2</strong> <code>x</code> vale <code>None</code> (la función <code>suma_a</code> solo imprime, no devuelve nada) e <code>y</code> vale 5. Imprime 5 una vez, por <code>suma_a</code>.</li>
+<li><strong>5.3</strong> a) <code>return n % 2 == 0</code>. b) <code>return c * 9 / 5 + 32</code>. c) acumular la suma en un <code>for</code> y devolver <code>total / len(lista)</code>.</li>
+<li><strong>5.4</strong> Imprime <code>5 [1, 2, 99]</code>. El número se copia dentro de la función, así que el cambio queda adentro. La lista es la misma que afuera, así que el <code>append</code> la modifica.</li>
+<li><strong>5.5</strong> Modelo: <code>def estado_ventilador(temp): if temp &gt; 28: return 'Ventilador ON'</code>, <code>return 'Ventilador OFF'</code>; <code>def alerta_humedad(hum): return hum &gt; 70</code>. Programa principal: <code>print(estado_ventilador(31))</code> y <code>if alerta_humedad(80): print('Alerta humedad')</code>.</li>
+<li><strong>5.6</strong> <code>maximo</code>: arrancar con <code>m = lista[0]</code> y actualizar en un <code>for</code>. <code>es_primo</code>: si <code>n &lt; 2</code> devuelve <code>False</code>; después probar <code>for d in range(2, n)</code> y si <code>n % d == 0</code> devuelve <code>False</code>; al final devuelve <code>True</code>. Da <code>True</code>, <code>False</code>, <code>True</code> para 2, 9 y 13.</li>
+</ul>
+<h3 id="bloque-6">Bloque 6</h3>
+<ul>
+<li><strong>6.1</strong> Caso base: <code>n == 0</code>. Caso recursivo: la llamada con <code>n - 1</code>. Imprime 3, 2, 1 y Despegue.</li>
+<li><strong>6.2</strong> <code>factorial(4) = 4 * factorial(3) = 4 * (3 * factorial(2)) = 4 * (3 * (2 * factorial(1))) = 4 * 3 * 2 * 1 = 24</code>.</li>
+<li><strong>6.3</strong> <code>if exp == 0: return 1</code>, <code>return base * potencia(base, exp - 1)</code>. <code>potencia(2, 5)</code> da 32.</li>
+<li><strong>6.4</strong> <code>if lista == []: return 0</code>, <code>return lista[0] + suma_lista(lista[1:])</code>. Con <code>[3, 5, 2]</code> da 10.</li>
+<li><strong>6.5</strong> a) <code>[x * 2 for x in nums]</code> da <code>[2, 4, 6, 8, 10, 12]</code>. b) <code>[x for x in nums if x % 2 == 0]</code> da <code>[2, 4, 6]</code>. c) <code>sum([x * x for x in nums if x % 2 == 1])</code> da 35.</li>
+<li><strong>6.6</strong> <code>sumar_hasta</code> no tiene caso base: nunca termina y Python da <code>RecursionError</code>. <code>contar</code> tiene caso base pero la llamada usa <code>n + 1</code>, que se aleja de 0: tampoco termina.</li>
+<li><strong>6.7</strong> <code>if lista == []: return 0</code>, <code>if lista[0] == x: return 1 + contar_apariciones(lista[1:], x)</code>, <code>return contar_apariciones(lista[1:], x)</code>. Da 3.</li>
+</ul>
+<h3 id="bloque-7">Bloque 7</h3>
+<ul>
+<li><strong>7.1</strong> Un orden válido: b, c, e, a, d.</li>
+<li><strong>7.2</strong> <code>'d:13:o'</code> y <code>led.write(1)</code>.</li>
+<li><strong>7.3</strong> <code>Iterator</code> es el proceso que va recibiendo en segundo plano los datos que manda la placa. Sin él, <code>read()</code> devuelve <code>None</code> y el programa no puede leer el sensor.</li>
+<li><strong>7.4</strong> <code>def a_temperatura(lectura): return lectura * 50</code> y <code>def hace_calor(temp): return temp &gt; 28</code>. Con 0.5 da 25 grados (<code>False</code>) y con 0.7 da 35 grados (<code>True</code>).</li>
+<li><strong>7.5</strong> <code>def encender(solo_este): for pin in (verde, amarillo, rojo): pin.write(0)</code> y después <code>solo_este.write(1)</code>. Programa: <code>encender(verde)</code>, <code>time.sleep(3)</code>, <code>encender(amarillo)</code>, <code>time.sleep(1)</code>, <code>encender(rojo)</code>, <code>time.sleep(3)</code>.</li>
+<li><strong>7.6</strong> Un orden razonable: cable USB y puerto correcto, <code>StandardFirmata</code> cargado en la placa, pin del código igual al pin conectado, polaridad del LED (pata larga al positivo) y resistencia en serie, y por último probar con otro LED o con el pin 13 integrado.</li>
+</ul>
+<h3 id="bloque-8">Bloque 8</h3>
+<ul>
+<li><strong>8.1</strong> La clase es el molde: describe cómo son todos los objetos de su tipo. El objeto es una pieza concreta fabricada con ese molde, con sus propios valores.</li>
+<li><strong>8.2</strong> Atributos: <code>nombre</code> y <code>encendido</code>. Métodos: <code>encender</code>, <code>apagar</code> y <code>estado</code>. En <code>v1.encender()</code>, <code>v1</code> es el objeto, <code>encender</code> es el mensaje que se le manda, y el método es el código de <code>encender</code> que ejecuta.</li>
+<li><strong>8.3</strong> Imprime <code>2 1</code>, porque cada objeto tiene su propia velocidad.</li>
+<li><strong>8.4</strong> Modelo: <code>class Sensor:</code> con <code>__init__(self, nombre)</code> que guarda <code>self.nombre = nombre</code> y <code>self.valor = 0</code>; <code>leer(self, nuevo_valor)</code> que hace <code>self.valor = nuevo_valor</code>; <code>describir(self)</code> que devuelve <code>self.nombre + ': ' + str(self.valor)</code>.</li>
+<li><strong>8.5</strong> Modelo: <code>__init__(self, pin)</code> guarda <code>self.pin = pin</code> y <code>self.encendido = False</code>; <code>prender</code> y <code>apagar</code> cambian <code>self.encendido</code>; <code>estado</code> devuelve <code>'ON'</code> si <code>self.encendido</code> y <code>'OFF'</code> si no.</li>
+<li><strong>8.6</strong> <code>class Ventilador(Dispositivo):</code> con <code>super().__init__(nombre)</code> y <code>self.velocidad = 1</code>; <code>class Calefactor(Dispositivo):</code> con <code>super().__init__(nombre)</code> y <code>self.potencia = potencia</code>. Ambos pueden llamar a <code>encender()</code> aunque no la definen: la heredan.</li>
+<li><strong>8.7</strong> <code>abrir(self, pin_ingresado)</code>: si <code>self.bloqueada()</code> no hace nada; si <code>pin_ingresado == '1234'</code> pone <code>self.abierta = True</code> y <code>self.intentos = 0</code>; si no, suma 1 a <code>self.intentos</code>. <code>bloqueada(self)</code> devuelve <code>self.intentos &gt;= 3</code>.</li>
+</ul>
+<h3 id="desafio-final">Desafío final</h3>
+<ul>
+<li>Pre: <code>temp</code> y <code>humedad</code> son números. Post: devuelve <code>True</code> si y solo si <code>temp &gt; 28</code> o <code>humedad &gt; 70</code>.</li>
+<li><code>decidir_ventilador</code>: <code>return temp &gt; 28 or humedad &gt; 70</code>.</li>
+<li>Listas: promedio 26.6 y 2 lecturas por encima de 28 (31 y 29).</li>
+<li>Recursión: <code>suma_recursiva(lista) / len(lista)</code> da 26.6 también.</li>
+<li><code>Invernadero</code>: <code>__init__</code> crea <code>self.lecturas = []</code>; <code>agregar</code> hace <code>self.lecturas.append(lectura)</code>; <code>promedio</code> devuelve <code>sum(self.lecturas) / len(self.lecturas)</code>.</li>
+</ul></details>
+  </main>
+</div>
+<footer class="pie">
+  <p><strong>Escuela Industrial N°9 "15 de Noviembre"</strong> · El Calafate, Santa Cruz</p>
+  <p>Taller de Programación · 3° 1° ACPI · Prof. Pablo Limardo – Jefatura ACPI</p>
+</footer>
+</body>
+</html>
