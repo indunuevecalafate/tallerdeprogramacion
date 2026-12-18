@@ -14,6 +14,7 @@
 <header class="top">
   <a class="marca" href="index.html"><img src="assets/logo.png" alt="" width="34" height="34"><span>Programación 3° ACPI</span></a>
   <nav aria-label="Guías"><a href="guia-estudio.html">Guía de estudio</a><a href="guia-ejercicios.html" aria-current="page">Guía de ejercicios</a><a href="guia-familias.html">Guía para familias</a></nav>
+  
 </header>
 <div class="layout">
   <aside class="indice" aria-label="Índice">
@@ -172,9 +173,14 @@ if hum &gt; 70:
         print(n)
         cuenta_regresiva(n - 1)
 </code></pre></div>
-<p><span class="ej"><b class="n">6.2</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d papel">Papel</em></span> Hacé la traza de <code>factorial(4)</code>, sabiendo que <code>factorial(n)</code> vale 1 si <code>n &lt;= 1</code>, y <code>n * factorial(n - 1)</code> en los demás casos.</p>
-<p><span class="ej"><b class="n">6.3</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d pc">PC</em></span> Escribí la función recursiva <code>potencia(base, exp)</code>, con <code>exp &gt;= 0</code>. Ayuda: <code>base ** 0</code> es 1, y <code>base ** exp</code> es <code>base * base ** (exp - 1)</code>. Probá <code>potencia(2, 5)</code>.</p>
-<p><span class="ej"><b class="n">6.4</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d pc">PC</em></span> Escribí la función recursiva <code>suma_lista(lista)</code> y probala con <code>[3, 5, 2]</code>.</p>
+<p><span class="ej"><b class="n">6.2</b><i class="niv n1" title="Nivel 1 de 3">★</i><em class="d papel">Papel</em></span> Completá los espacios de la función que suma los números de 1 hasta <code>n</code>, y decí cuánto da <code>suma_hasta(4)</code>:</p>
+<div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">def suma_hasta(n):
+    if n == ___:
+        return ___
+    return n + suma_hasta(___)
+</code></pre></div>
+<p><span class="ej"><b class="n">6.3</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d papel">Papel</em></span> Dibujá la bajada y la subida de <code>suma_hasta(3)</code>, como en la guía de estudio: primero cada llamada esperando a la siguiente, y después cada respuesta volviendo.</p>
+<p><span class="ej"><b class="n">6.4</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d pc">PC</em></span> Escribí la función recursiva <code>suma_lista(lista)</code> y probala con <code>[3, 5, 2]</code>. Pista: el caso base es la lista vacía, y el caso recursivo es el primer elemento más la suma del resto (<code>lista[1:]</code>).</p>
 <p><span class="ej"><b class="n">6.5</b><i class="niv n2" title="Nivel 2 de 3">★★</i><em class="d pc">PC</em></span> Con <code>nums = [1, 2, 3, 4, 5, 6]</code>, y usando <code>map</code>, <code>filter</code>, <code>lambda</code> o comprensiones, obtené: a) la lista de los dobles, b) solo los números pares, c) la suma de los cuadrados de los impares.</p>
 <p><span class="ej"><b class="n">6.6</b><i class="niv n3" title="Nivel 3 de 3">★★★</i><em class="d papel">Papel</em></span> Detective de errores: ¿qué falla en cada función y qué pasaría al ejecutarla?</p>
 <div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">def sumar_hasta(n):
@@ -286,9 +292,9 @@ print(v1.velocidad, v2.velocidad)
 <h3 id="bloque-6">Bloque 6</h3>
 <ul>
 <li><strong>6.1</strong> Caso base: <code>n == 0</code>. Caso recursivo: la llamada con <code>n - 1</code>. Imprime 3, 2, 1 y Despegue.</li>
-<li><strong>6.2</strong> <code>factorial(4) = 4 * factorial(3) = 4 * (3 * factorial(2)) = 4 * (3 * (2 * factorial(1))) = 4 * 3 * 2 * 1 = 24</code>.</li>
-<li><strong>6.3</strong> <code>if exp == 0: return 1</code>, <code>return base * potencia(base, exp - 1)</code>. <code>potencia(2, 5)</code> da 32.</li>
-<li><strong>6.4</strong> <code>if lista == []: return 0</code>, <code>return lista[0] + suma_lista(lista[1:])</code>. Con <code>[3, 5, 2]</code> da 10.</li>
+<li><strong>6.2</strong> <code>if n == 0: return 0</code> y <code>return n + suma_hasta(n - 1)</code>. <code>suma_hasta(4)</code> da 10 (4 + 3 + 2 + 1 + 0).</li>
+<li><strong>6.3</strong> Bajada: <code>suma_hasta(3) = 3 + suma_hasta(2)</code>, que espera a <code>2 + suma_hasta(1)</code>, que espera a <code>1 + suma_hasta(0)</code>, que es el caso base y vale 0. Subida: <code>suma_hasta(0)</code> devuelve 0; <code>suma_hasta(1)</code> devuelve 1; <code>suma_hasta(2)</code> devuelve 3; <code>suma_hasta(3)</code> devuelve 6.</li>
+<li><strong>6.4</strong> <code>if lista == []: return 0</code> y <code>return lista[0] + suma_lista(lista[1:])</code>. Con <code>[3, 5, 2]</code> da 10.</li>
 <li><strong>6.5</strong> a) <code>[x * 2 for x in nums]</code> da <code>[2, 4, 6, 8, 10, 12]</code>. b) <code>[x for x in nums if x % 2 == 0]</code> da <code>[2, 4, 6]</code>. c) <code>sum([x * x for x in nums if x % 2 == 1])</code> da 35.</li>
 <li><strong>6.6</strong> <code>sumar_hasta</code> no tiene caso base: nunca termina y Python da <code>RecursionError</code>. <code>contar</code> tiene caso base pero la llamada usa <code>n + 1</code>, que se aleja de 0: tampoco termina.</li>
 <li><strong>6.7</strong> <code>if lista == []: return 0</code>, <code>if lista[0] == x: return 1 + contar_apariciones(lista[1:], x)</code>, <code>return contar_apariciones(lista[1:], x)</code>. Da 3.</li>
@@ -324,7 +330,7 @@ print(v1.velocidad, v2.velocidad)
 </div>
 <footer class="pie">
   <p><strong>Escuela Industrial N°9 "15 de Noviembre"</strong> · El Calafate, Santa Cruz</p>
-  <p>Taller de Programación · 3° 1° ACPI · Prof. Pablo Limardo – ACPI</p>
+  <p>Taller de Programación · 3° 1° ACPI · Prof. Pablo Limardo – Jefatura ACPI</p>
 </footer>
 </body>
 </html>

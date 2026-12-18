@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cómo usar esta guía</title>
+<title>Guía de estudio · Taller de Programación 3° · Febrero</title>
 <meta name="description" content="Ocho misiones cortas para preparar febrero a tu ritmo: leé, probá el código y tildá cada checkpoint.">
 <link rel="icon" href="assets/logo.png">
 <link rel="stylesheet" href="css/guias.css">
@@ -14,33 +14,53 @@
 <header class="top">
   <a class="marca" href="index.html"><img src="assets/logo.png" alt="" width="34" height="34"><span>Programación 3° ACPI</span></a>
   <nav aria-label="Guías"><a href="guia-estudio.html" aria-current="page">Guía de estudio</a><a href="guia-ejercicios.html">Guía de ejercicios</a><a href="guia-familias.html">Guía para familias</a></nav>
+  <div class="reloj" role="group" aria-label="Temporizador de sesión"><span id="reloj-t" aria-live="off">25:00</span><button type="button" class="btn" id="reloj-b">Iniciar sesión de 25 min</button><button type="button" class="btn" id="reloj-r" aria-label="Reiniciar temporizador">↺</button></div>
 </header>
 <div class="layout">
   <aside class="indice" aria-label="Índice">
-    <details open><summary>En esta guía</summary><ol><li><a href="#plan-de-estudio-sugerido">Plan de estudio sugerido</a></li><li><a href="#mision-1-algoritmos-y-especificacion">Misión 1: algoritmos y especificación</a></li><li><a href="#mision-2-variables-tipos-y-expresiones">Misión 2: variables, tipos y expresiones</a></li><li><a href="#mision-3-estructuras-de-control">Misión 3: estructuras de control</a></li><li><a href="#mision-4-arreglos-listas">Misión 4: arreglos (listas)</a></li><li><a href="#mision-5-funciones-parametros-y-modularizacion">Misión 5: funciones, parámetros y modularización</a></li><li><a href="#mision-6-paradigma-funcional-recursion-y-listas">Misión 6: paradigma funcional, recursión y listas</a></li><li><a href="#mision-7-integracion-con-hardware-arduino-con-python">Misión 7: integración con hardware, Arduino con Python</a></li><li><a href="#mision-8-objetos-clases-y-herencia">Misión 8: objetos, clases y herencia</a></li><li><a href="#checklist-final-y-consejos-para-la-mesa">Checklist final y consejos para la mesa</a></li><li><a href="#glosario">Glosario</a></li></ol></details>
+    <details open><summary>En esta guía</summary><ol><li><a href="#como-usar-esta-guia">Cómo usar esta guía</a></li><li><a href="#plan-de-estudio-sugerido">Plan de estudio sugerido</a></li><li><a href="#mision-1-algoritmos-y-especificacion">Misión 1: algoritmos y especificación</a></li><li><a href="#mision-2-variables-tipos-y-expresiones">Misión 2: variables, tipos y expresiones</a></li><li><a href="#mision-3-estructuras-de-control">Misión 3: estructuras de control</a></li><li><a href="#mision-4-arreglos-listas">Misión 4: arreglos (listas)</a></li><li><a href="#mision-5-funciones-parametros-y-modularizacion">Misión 5: funciones, parámetros y modularización</a></li><li><a href="#mision-6-paradigma-funcional-recursion-y-listas">Misión 6: paradigma funcional, recursión y listas</a></li><li><a href="#mision-7-integracion-con-hardware-arduino-con-python">Misión 7: integración con hardware, Arduino con Python</a></li><li><a href="#mision-8-objetos-clases-y-herencia">Misión 8: objetos, clases y herencia</a></li><li><a href="#checklist-final-y-consejos-para-la-mesa">Checklist final y consejos para la mesa</a></li><li><a href="#glosario">Glosario</a></li></ol></details>
   </aside>
   <main id="contenido">
     <p class="kicker">Para el alumno · Taller de Programación 3° · Febrero</p>
-    <h1>Cómo usar esta guía</h1>
+    <h1>Guía de estudio</h1>
     <p class="bajada">Ocho misiones cortas para preparar febrero a tu ritmo: leé, probá el código y tildá cada checkpoint.</p>
     <div class="acciones"><button type="button" id="imprimir" class="btn">Imprimir o guardar en PDF</button></div>
-    <p><strong>Qué se evalúa en febrero</strong></p>
+    <h2 id="como-usar-esta-guia">Cómo usar esta guía</h2>
+<p>Esta guía te lleva de la mano por los contenidos de febrero en 8 misiones, repartidas en <strong>16 sesiones de 25 minutos</strong>. Cada sesión tiene un solo objetivo, así que no hace falta que estudies mucho de golpe.</p>
+<p><strong>Qué se evalúa en febrero</strong></p>
 <ul>
 <li><strong>Bloque 1, misiones 1 a 5:</strong> diseño de algoritmos (tecnologías libres y propietarias, especificación de programas, precondiciones y postcondiciones) y programación imperativa (operadores, variables, tipos, expresiones, estructuras de control, arreglos, funciones, pasaje de parámetros y modularización).</li>
 <li><strong>Bloque 2, misiones 6 y 7:</strong> paradigma funcional (recursión y condiciones de terminación, tipo de dato lista y funciones sobre listas) e integración con hardware: uso en Arduino.</li>
 <li><strong>Bloque 3, misión 8:</strong> paradigma orientado a objetos (objetos y mensajes, atributos, métodos, clases y herencia).</li>
 </ul>
 <p>Si solo debés un bloque, estudiá únicamente las misiones de ese bloque.</p>
-<p><strong>Cómo es cada misión</strong></p>
-<ol>
-<li><strong>La idea:</strong> el concepto explicado con una analogía.</li>
-<li><strong>El código:</strong> un ejemplo corto y comentado.</li>
-<li><strong>Mini-misión:</strong> algo para hacer ya, antes de seguir.</li>
-<li><strong>Checkpoint:</strong> una lista para confirmar que lo entendiste. Las tildes se guardan en tu navegador.</li>
-</ol>
+<p><strong>Cómo es una sesión de 25 minutos</strong></p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Minutos</th>
+<th>Qué hacés</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Minutos">0 a 10</td>
+<td data-label="Qué hacés">Leer la parte de la misión que toca. Parar en cada código y entenderlo</td>
+</tr>
+<tr>
+<td data-label="Minutos">10 a 15</td>
+<td data-label="Qué hacés">Hacer la mini-misión de la sesión, sin mirar el ejemplo</td>
+</tr>
+<tr>
+<td data-label="Minutos">15 a 25</td>
+<td data-label="Qué hacés">Hacer los ejercicios sugeridos en la <a href="guia-ejercicios.html">Guía de ejercicios</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Al final de cada sesión tildá el checkpoint y descansá 5 minutos. Arriba de cada página tenés un temporizador de 25 minutos.</p>
 <p><strong>Reglas del entrenador</strong></p>
 <ul>
-<li>Una misión por sesión. A los 25 o 40 minutos, cortá y descansá 5 o 10.</li>
+<li>Una sesión por vez. Si te sobra energía, mejor repasá la sesión anterior que adelantarte.</li>
 <li>Escribí el código vos. Copiar y pegar no entrena.</li>
 <li>Si te trabás 10 minutos en algo, anotá la duda, pasá a otra cosa y volvé después.</li>
 <li>Explicá en voz alta lo que hacés, aunque sea a un peluche. Si podés explicarlo, lo entendiste.</li>
@@ -48,86 +68,125 @@
 </ul>
 <p><strong>Qué necesitás</strong></p>
 <ul>
-<li>Python 3 (Visual Studio Code o un editor online de Python), papel y lápiz.</li>
-<li>Para la misión 7, una placa Arduino con cable USB. Si no tenés placa, hacé esa misión en papel.</li>
-<li>La <a href="guia-ejercicios.html">Guía de ejercicios</a> para practicar cada tema, y la <a href="guia-familias.html">Guía para familias</a> para que te acompañen en casa.</li>
+<li>Python 3 (Thonny, IDLE o un editor online de Python), papel y lápiz.</li>
+<li>Para las misiones 7, una placa Arduino con cable USB. Si no tenés placa, hacé esas sesiones en papel.</li>
+<li>La <a href="guia-ejercicios.html">Guía de ejercicios</a> para practicar y la <a href="guia-familias.html">Guía para familias</a> para que te acompañen en casa.</li>
 </ul>
 <h2 id="plan-de-estudio-sugerido">Plan de estudio sugerido</h2>
-<p>Diez sesiones de 30 a 40 minutos, a razón de 3 a 5 por semana, alcanzan para recorrer todo y dejar la última para un simulacro.</p>
+<p>Son 16 sesiones de 25 minutos: cuatro por semana, durante cuatro semanas. Los ejercicios sugeridos son los ★ y ★★ del bloque; los ★★★ dejalos para el fin de semana o para el repaso.</p>
 <div class="tabla"><table>
 <thead>
 <tr>
 <th>Sesión</th>
-<th>Misión</th>
-<th>Qué hacés</th>
+<th>Qué estudiás</th>
+<th>Ejercicios sugeridos</th>
 <th>Checkpoint</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>1</td>
-<td>1. Algoritmos y especificación</td>
-<td>Leer y hacer las 2 mini-misiones</td>
-<td>Explico con un ejemplo qué es una precondición y una postcondición</td>
+<td data-label="Sesión">1</td>
+<td data-label="Qué estudiás">Misión 1: algoritmos y especificación</td>
+<td data-label="Ejercicios sugeridos">1.1, 1.2, 1.4</td>
+<td data-label="Checkpoint">Explico qué es una precondición y una postcondición con un ejemplo</td>
 </tr>
 <tr>
-<td>2</td>
-<td>2. Variables, tipos y expresiones</td>
-<td>Hacer trazas de estado en papel</td>
-<td>Predigo el resultado de 5 expresiones sin la computadora</td>
+<td data-label="Sesión">2</td>
+<td data-label="Qué estudiás">Misión 2, primera parte: variables y tipos</td>
+<td data-label="Ejercicios sugeridos">2.1, 2.2</td>
+<td data-label="Checkpoint">Digo el tipo de cualquier valor</td>
 </tr>
 <tr>
-<td>3</td>
-<td>3. Selección (if)</td>
-<td>Escribir decisiones con if, elif y else</td>
-<td>Escribo un if/elif/else sin mirar el ejemplo</td>
+<td data-label="Sesión">3</td>
+<td data-label="Qué estudiás">Misión 2, segunda parte: operadores, expresiones y traza</td>
+<td data-label="Ejercicios sugeridos">2.3, 2.4</td>
+<td data-label="Checkpoint">Hago una traza de estado de 4 líneas</td>
 </tr>
 <tr>
-<td>4</td>
-<td>3. Iteración (for y while)</td>
-<td>Escribir bucles que cuentan y suman</td>
-<td>Escribo un bucle que suma del 1 al 10</td>
+<td data-label="Sesión">4</td>
+<td data-label="Qué estudiás">Misión 3, primera parte: selección (if)</td>
+<td data-label="Ejercicios sugeridos">3.1, 3.2</td>
+<td data-label="Checkpoint">Escribo un if/elif/else sin mirar el ejemplo</td>
 </tr>
 <tr>
-<td>5</td>
-<td>4. Arreglos (listas)</td>
-<td>Recorrer y acumular</td>
-<td>Calculo promedio y mayor de una lista</td>
+<td data-label="Sesión">5</td>
+<td data-label="Qué estudiás">Misión 3, segunda parte: iteración (for y while)</td>
+<td data-label="Ejercicios sugeridos">3.4, 3.5</td>
+<td data-label="Checkpoint">Escribo un bucle que suma del 1 al 10</td>
 </tr>
 <tr>
-<td>6</td>
-<td>5. Funciones y modularización</td>
-<td>Escribir 3 funciones con return</td>
-<td>Explico la diferencia entre print y return</td>
+<td data-label="Sesión">6</td>
+<td data-label="Qué estudiás">Misión 4: arreglos (listas)</td>
+<td data-label="Ejercicios sugeridos">4.1, 4.2, 4.4</td>
+<td data-label="Checkpoint">Calculo promedio y mayor de una lista</td>
 </tr>
 <tr>
-<td>7</td>
-<td>6. Recursión y listas</td>
-<td>Hacer la traza de factorial</td>
-<td>Identifico el caso base de una función</td>
+<td data-label="Sesión">7</td>
+<td data-label="Qué estudiás">Misión 5, primera parte: funciones y return</td>
+<td data-label="Ejercicios sugeridos">5.1, 5.2, 5.3</td>
+<td data-label="Checkpoint">Explico la diferencia entre print y return</td>
 </tr>
 <tr>
-<td>8</td>
-<td>7. Arduino con Python</td>
-<td>Leer el código de PyFirmata y armarlo si tenés placa</td>
-<td>Explico para qué sirve el Iterator</td>
+<td data-label="Sesión">8</td>
+<td data-label="Qué estudiás">Misión 5, segunda parte: parámetros y modularización</td>
+<td data-label="Ejercicios sugeridos">5.4, 5.5</td>
+<td data-label="Checkpoint">Divido un programa en dos funciones</td>
 </tr>
 <tr>
-<td>9</td>
-<td>8. Objetos y herencia</td>
-<td>Escribir una clase con atributos y métodos</td>
-<td>Creo un objeto y le mando un mensaje</td>
+<td data-label="Sesión">9</td>
+<td data-label="Qué estudiás">Misión 6, sesión 9: la idea de recursión</td>
+<td data-label="Ejercicios sugeridos">6.1, 6.2</td>
+<td data-label="Checkpoint">Explico la recursión con el ejemplo de la fila</td>
 </tr>
 <tr>
-<td>10</td>
-<td>Repaso</td>
-<td>Hacer el Desafío final de la Guía de ejercicios</td>
-<td>Lo resuelvo sin mirar las respuestas</td>
+<td data-label="Sesión">10</td>
+<td data-label="Qué estudiás">Misión 6, sesión 10: cómo escribir una recursiva</td>
+<td data-label="Ejercicios sugeridos">6.3</td>
+<td data-label="Checkpoint">Aplico la receta de cuatro pasos</td>
+</tr>
+<tr>
+<td data-label="Sesión">11</td>
+<td data-label="Qué estudiás">Misión 6, sesión 11: listas y funciones sobre listas</td>
+<td data-label="Ejercicios sugeridos">6.4, 6.5</td>
+<td data-label="Checkpoint">Escribo la suma de una lista recursiva</td>
+</tr>
+<tr>
+<td data-label="Sesión">12</td>
+<td data-label="Qué estudiás">Misión 7, primera parte: Arduino y PyFirmata</td>
+<td data-label="Ejercicios sugeridos">7.1, 7.2, 7.3</td>
+<td data-label="Checkpoint">Leo una cadena como <code>'d:13:o'</code></td>
+</tr>
+<tr>
+<td data-label="Sesión">13</td>
+<td data-label="Qué estudiás">Misión 7, segunda parte: sensores y programa completo</td>
+<td data-label="Ejercicios sugeridos">7.4</td>
+<td data-label="Checkpoint">Explico para qué sirve el Iterator</td>
+</tr>
+<tr>
+<td data-label="Sesión">14</td>
+<td data-label="Qué estudiás">Misión 8, primera parte: clases y objetos</td>
+<td data-label="Ejercicios sugeridos">8.1, 8.2, 8.3</td>
+<td data-label="Checkpoint">Creo un objeto y le mando un mensaje</td>
+</tr>
+<tr>
+<td data-label="Sesión">15</td>
+<td data-label="Qué estudiás">Misión 8, segunda parte: herencia</td>
+<td data-label="Ejercicios sugeridos">8.4, 8.5</td>
+<td data-label="Checkpoint">Escribo una clase hija</td>
+</tr>
+<tr>
+<td data-label="Sesión">16</td>
+<td data-label="Qué estudiás">Repaso y simulacro</td>
+<td data-label="Ejercicios sugeridos">El Desafío final</td>
+<td data-label="Checkpoint">Lo resuelvo sin mirar las respuestas</td>
 </tr>
 </tbody>
 </table></div>
-<p>Tachá cada sesión cuando la termines. Ver la tabla llenarse de tildes motiva más de lo que parece.</p>
+<p><strong>Cuidado con el tiempo real.</strong> Una sesión de 25 minutos alcanza para un objetivo chico, no para dominar un tema. Si en una sesión no llegás a los ejercicios, hacelos en la siguiente antes de avanzar. Cuatro sesiones por semana dejan poco margen: si faltás a una, sumá una quinta sesión esa semana o usá el fin de semana. La sesión 16 es solo para repasar lo que te quedó flojo, no para estudiar algo nuevo.</p>
 <h2 id="mision-1-algoritmos-y-especificacion">Misión 1: algoritmos y especificación</h2>
+<blockquote>
+<p><strong>Sesión 1 · 25 minutos.</strong></p>
+</blockquote>
 <p><strong>La idea.</strong> Un algoritmo es una receta: una lista de pasos ordenados, claros y finitos que resuelve un problema. «Hacé un mate rico» no es un algoritmo. «Calentá el agua, poné yerba, cebá» sí lo es.</p>
 <p>Un buen algoritmo es <strong>preciso</strong> (sin ambigüedades), <strong>ordenado</strong>, <strong>finito</strong> (termina) y tiene <strong>entrada</strong> (lo que recibe) y <strong>salida</strong> (lo que devuelve). Un programa es un algoritmo escrito en un lenguaje que la computadora entiende, como Python.</p>
 <p><strong>Tecnologías libres y propietarias</strong></p>
@@ -141,19 +200,19 @@
 </thead>
 <tbody>
 <tr>
-<td>Qué podés hacer</td>
-<td>Usarlo, estudiarlo, modificarlo y compartirlo</td>
-<td>Usarlo solo bajo las condiciones de su dueño</td>
+<td data-label="">Qué podés hacer</td>
+<td data-label="Libre">Usarlo, estudiarlo, modificarlo y compartirlo</td>
+<td data-label="Propietario">Usarlo solo bajo las condiciones de su dueño</td>
 </tr>
 <tr>
-<td>Código</td>
-<td>Abierto, cualquiera puede leerlo</td>
-<td>Cerrado, es un secreto</td>
+<td data-label="">Código</td>
+<td data-label="Libre">Abierto, cualquiera puede leerlo</td>
+<td data-label="Propietario">Cerrado, es un secreto</td>
 </tr>
 <tr>
-<td>Ejemplos</td>
-<td>Python, Linux, Arduino IDE, LibreOffice, Node-RED</td>
-<td>Windows, Microsoft Office, Photoshop</td>
+<td data-label="">Ejemplos</td>
+<td data-label="Libre">Python, Linux, Arduino IDE, LibreOffice, Node-RED</td>
+<td data-label="Propietario">Windows, Microsoft Office, Photoshop</td>
 </tr>
 </tbody>
 </table></div>
@@ -174,11 +233,14 @@ Postcondición: devuelve (n1 + n2 + n3) / 3
 <p><strong>Mini-misión 2.</strong> Si <code>dividir(a, b)</code> se usa con <code>b = 0</code>, ¿qué precondición se rompió y quién la rompió?</p>
 <p><strong>Checkpoint</strong></p>
 <ul>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-1"><span>Puedo explicar qué es un algoritmo con un ejemplo de la vida diaria.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-2"><span>Puedo decir si un programa es libre o propietario y por qué.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-3"><span>Puedo escribir una precondición y una postcondición para una función simple.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-1" type="checkbox"/><span>Puedo explicar qué es un algoritmo con un ejemplo de la vida diaria.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-2" type="checkbox"/><span>Puedo decir si un programa es libre o propietario y por qué.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-3" type="checkbox"/><span>Puedo escribir una precondición y una postcondición para una función simple.</span></label></li>
 </ul>
 <h2 id="mision-2-variables-tipos-y-expresiones">Misión 2: variables, tipos y expresiones</h2>
+<blockquote>
+<p><strong>Sesiones 2 y 3 · 25 minutos cada una.</strong> La sesión 2 llega hasta los tipos de datos; la sesión 3 sigue con operadores y trazas.</p>
+</blockquote>
 <p><strong>La idea.</strong> Una variable es una caja con etiqueta: el nombre es la etiqueta y adentro guarda un dato. El signo <code>=</code> no significa «es igual a», significa «guardá esto en la caja». El <strong>estado</strong> del programa es la foto de todas las cajas en un momento dado.</p>
 <div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">temperatura = 28          # int: entero
 humedad = 55.5            # float: decimal
@@ -197,27 +259,31 @@ temperatura = temperatura + 2   # ahora vale 30
 </thead>
 <tbody>
 <tr>
-<td><code>int</code></td>
-<td>Números enteros</td>
-<td><code>7</code>, <code>-3</code></td>
+<td data-label="Tipo"><code>int</code></td>
+<td data-label="Qué guarda">Números enteros</td>
+<td data-label="Ejemplos"><code>7</code>, <code>-3</code></td>
 </tr>
 <tr>
-<td><code>float</code></td>
-<td>Números con decimales</td>
-<td><code>3.14</code>, <code>7.0</code></td>
+<td data-label="Tipo"><code>float</code></td>
+<td data-label="Qué guarda">Números con decimales</td>
+<td data-label="Ejemplos"><code>3.14</code>, <code>7.0</code></td>
 </tr>
 <tr>
-<td><code>str</code></td>
-<td>Texto, siempre entre comillas</td>
-<td><code>'hola'</code>, <code>'7'</code></td>
+<td data-label="Tipo"><code>str</code></td>
+<td data-label="Qué guarda">Texto, siempre entre comillas</td>
+<td data-label="Ejemplos"><code>'hola'</code>, <code>'7'</code></td>
 </tr>
 <tr>
-<td><code>bool</code></td>
-<td>Verdadero o falso</td>
-<td><code>True</code>, <code>False</code></td>
+<td data-label="Tipo"><code>bool</code></td>
+<td data-label="Qué guarda">Verdadero o falso</td>
+<td data-label="Ejemplos"><code>True</code>, <code>False</code></td>
 </tr>
 </tbody>
 </table></div>
+<p><strong>Mini-misión de la sesión.</strong> Decí el tipo de cada valor: <code>'7'</code>, <code>7</code>, <code>7.0</code>, <code>True</code>. Después escribí una variable <code>ciudad</code> con el texto <code>'El Calafate'</code>.</p>
+<blockquote>
+<p><strong>Fin de la sesión 2.</strong> Descansá 5 minutos. En la sesión 3 seguís con operadores y expresiones.</p>
+</blockquote>
 <p><strong>Operadores</strong></p>
 <div class="tabla"><table>
 <thead>
@@ -229,19 +295,19 @@ temperatura = temperatura + 2   # ahora vale 30
 </thead>
 <tbody>
 <tr>
-<td>Aritméticos</td>
-<td><code>+</code> <code>-</code> <code>*</code> <code>/</code> <code>//</code> <code>%</code> <code>**</code></td>
-<td>Suma, resta, producto, división, división entera, resto, potencia</td>
+<td data-label="Familia">Aritméticos</td>
+<td data-label="Operadores"><code>+</code> <code>-</code> <code>*</code> <code>/</code> <code>//</code> <code>%</code> <code>**</code></td>
+<td data-label="Qué hacen">Suma, resta, producto, división, división entera, resto, potencia</td>
 </tr>
 <tr>
-<td>De comparación</td>
-<td><code>==</code> <code>!=</code> <code>&lt;</code> <code>&gt;</code> <code>&lt;=</code> <code>&gt;=</code></td>
-<td>Comparan y devuelven <code>True</code> o <code>False</code></td>
+<td data-label="Familia">De comparación</td>
+<td data-label="Operadores"><code>==</code> <code>!=</code> <code>&lt;</code> <code>&gt;</code> <code>&lt;=</code> <code>&gt;=</code></td>
+<td data-label="Qué hacen">Comparan y devuelven <code>True</code> o <code>False</code></td>
 </tr>
 <tr>
-<td>Lógicos</td>
-<td><code>and</code> <code>or</code> <code>not</code></td>
-<td>Combinan condiciones</td>
+<td data-label="Familia">Lógicos</td>
+<td data-label="Operadores"><code>and</code> <code>or</code> <code>not</code></td>
+<td data-label="Qué hacen">Combinan condiciones</td>
 </tr>
 </tbody>
 </table></div>
@@ -262,19 +328,19 @@ a = a + b
 </thead>
 <tbody>
 <tr>
-<td><code>a = 3</code></td>
-<td>3</td>
-<td>sin valor</td>
+<td data-label="Línea"><code>a = 3</code></td>
+<td data-label="a">3</td>
+<td data-label="b">sin valor</td>
 </tr>
 <tr>
-<td><code>b = a * 2</code></td>
-<td>3</td>
-<td>6</td>
+<td data-label="Línea"><code>b = a * 2</code></td>
+<td data-label="a">3</td>
+<td data-label="b">6</td>
 </tr>
 <tr>
-<td><code>a = a + b</code></td>
-<td>9</td>
-<td>6</td>
+<td data-label="Línea"><code>a = a + b</code></td>
+<td data-label="a">9</td>
+<td data-label="b">6</td>
 </tr>
 </tbody>
 </table></div>
@@ -288,11 +354,14 @@ a = a + b
 <p><strong>Mini-misión 2.</strong> Hacé la traza de estado de <code>x = 10</code>, <code>y = x - 4</code>, <code>x = y * 2</code>.</p>
 <p><strong>Checkpoint</strong></p>
 <ul>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-4"><span>Puedo decir el tipo de cualquier valor.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-5"><span>Puedo calcular una expresión con varios operadores.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-6"><span>Puedo hacer una traza de estado de 4 líneas sin errores.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-4" type="checkbox"/><span>Puedo decir el tipo de cualquier valor.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-5" type="checkbox"/><span>Puedo calcular una expresión con varios operadores.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-6" type="checkbox"/><span>Puedo hacer una traza de estado de 4 líneas sin errores.</span></label></li>
 </ul>
 <h2 id="mision-3-estructuras-de-control">Misión 3: estructuras de control</h2>
+<blockquote>
+<p><strong>Sesiones 4 y 5 · 25 minutos cada una.</strong> La sesión 4 llega hasta la selección; la sesión 5 sigue con los bucles.</p>
+</blockquote>
 <p><strong>La idea.</strong> Todo programa se mueve con tres formas básicas, igual que una receta: hacer los pasos en orden (<strong>secuencia</strong>), decidir según lo que pasa, como «si la masa está seca, agregá agua» (<strong>selección</strong>), y repetir hasta lograr algo, como «batí hasta que espese» (<strong>iteración</strong>).</p>
 <p><strong>Secuencia.</strong> Las instrucciones se ejecutan una detrás de otra, y el orden importa: no podés usar una variable antes de crearla.</p>
 <div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">a = 5
@@ -308,6 +377,10 @@ else:
     print('LLENO: bomba OFF')
 </code></pre></div>
 <p>Cada condición termina con dos puntos y el bloque va con sangría de 4 espacios. Python revisa de arriba hacia abajo y ejecuta solo el primer bloque cuya condición da <code>True</code>.</p>
+<p><strong>Mini-misión de la sesión.</strong> Con <code>temp = 30</code>, escribí un <code>if</code> que muestre <code>Calor</code> si pasa de 28 y <code>Normal</code> en los demás casos.</p>
+<blockquote>
+<p><strong>Fin de la sesión 4.</strong> Descansá 5 minutos. En la sesión 5 seguís con bucles.</p>
+</blockquote>
 <p><strong>Iteración con for y while</strong></p>
 <ul>
 <li><code>for</code> se usa cuando sabés cuántas veces repetir.</li>
@@ -338,11 +411,14 @@ print(suma)    # 55
 <p><strong>Mini-misión 2.</strong> Con <code>temp = 30</code>, usá un <code>while</code> que imprima la temperatura y la baje de a 1 hasta llegar a 25.</p>
 <p><strong>Checkpoint</strong></p>
 <ul>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-7"><span>Puedo escribir un if/elif/else sin mirar un ejemplo.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-8"><span>Sé cuándo conviene for y cuándo while.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-9"><span>Puedo escribir un bucle que acumule una suma.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-7" type="checkbox"/><span>Puedo escribir un if/elif/else sin mirar un ejemplo.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-8" type="checkbox"/><span>Sé cuándo conviene for y cuándo while.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-9" type="checkbox"/><span>Puedo escribir un bucle que acumule una suma.</span></label></li>
 </ul>
 <h2 id="mision-4-arreglos-listas">Misión 4: arreglos (listas)</h2>
+<blockquote>
+<p><strong>Sesión 6 · 25 minutos.</strong></p>
+</blockquote>
 <p><strong>La idea.</strong> Una lista es una fila de casilleros numerados, como los de un vestuario. Cada casillero guarda un dato y se identifica por su número, que empieza en <strong>0</strong>.</p>
 <div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">temps = [22, 31, 18, 30, 27]
 print(temps[0])      # 22, el primero
@@ -379,11 +455,14 @@ print(mayor)
 <p><strong>Mini-misión 2.</strong> Contá cuántas notas de esa lista son 6 o más.</p>
 <p><strong>Checkpoint</strong></p>
 <ul>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-10"><span>Sé por qué el primer índice es 0.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-11"><span>Puedo recorrer una lista con for de las dos formas.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-12"><span>Puedo calcular promedio, mayor y cantidad que cumple una condición.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-10" type="checkbox"/><span>Sé por qué el primer índice es 0.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-11" type="checkbox"/><span>Puedo recorrer una lista con for de las dos formas.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-12" type="checkbox"/><span>Puedo calcular promedio, mayor y cantidad que cumple una condición.</span></label></li>
 </ul>
 <h2 id="mision-5-funciones-parametros-y-modularizacion">Misión 5: funciones, parámetros y modularización</h2>
+<blockquote>
+<p><strong>Sesiones 7 y 8 · 25 minutos cada una.</strong> La sesión 7 llega hasta <code>print</code> contra <code>return</code>; la sesión 8 sigue con variables locales y modularización.</p>
+</blockquote>
 <p><strong>La idea.</strong> Una función es una máquina con nombre, como una licuadora: le entra algo (parámetros), hace su trabajo y entrega un resultado (<code>return</code>). <strong>Modularizar</strong> es dividir un programa grande en piezas chicas, como bloques de LEGO: cada pieza hace una sola cosa, se prueba por separado y se puede reutilizar.</p>
 <div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">def celsius_a_fahrenheit(c):      # c es el parámetro
     f = c * 9 / 5 + 32
@@ -407,6 +486,10 @@ def promedio(lista):
         total = total + x
     return total / len(lista)
 </code></pre></div>
+<p><strong>Mini-misión de la sesión.</strong> Escribí <code>cuadrado(n)</code>, que devuelve <code>n * n</code>, y llamala con 7.</p>
+<blockquote>
+<p><strong>Fin de la sesión 7.</strong> Descansá 5 minutos. En la sesión 8 seguís con parámetros y modularización.</p>
+</blockquote>
 <p><strong>Variables locales.</strong> Lo que se crea dentro de una función solo existe ahí adentro.</p>
 <p><strong>Pasaje de parámetros.</strong> Los números y los textos que recibe una función no cambian afuera. Las listas sí pueden modificarse, porque la función trabaja sobre la misma lista.</p>
 <div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">def agregar_cero(lista):
@@ -437,70 +520,167 @@ print(estado, bomba_encendida(estado))    # VACIO True
 <li>Olvidar los paréntesis al llamar: <code>es_par</code> no es lo mismo que <code>es_par(4)</code>.</li>
 <li>Querer usar afuera una variable creada adentro de la función.</li>
 </ul>
-<p><strong>Mini-misión 1.</strong> Escribí <code>cuadrado(n)</code>, que devuelve <code>n * n</code>, y llamala con 7.</p>
-<p><strong>Mini-misión 2.</strong> Escribí <code>es_mayor_de_edad(edad)</code>, que devuelve <code>True</code> si <code>edad</code> es 18 o más.</p>
+<p><strong>Mini-misión de la sesión.</strong> Escribí <code>es_mayor_de_edad(edad)</code>, que devuelve <code>True</code> si <code>edad</code> es 18 o más.</p>
 <p><strong>Checkpoint</strong></p>
 <ul>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-13"><span>Puedo explicar la diferencia entre <code>print</code> y <code>return</code>.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-14"><span>Puedo escribir una función con parámetros y valor devuelto.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-15"><span>Puedo dividir un programa en dos o tres funciones.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-13" type="checkbox"/><span>Puedo explicar la diferencia entre <code>print</code> y <code>return</code>.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-14" type="checkbox"/><span>Puedo escribir una función con parámetros y valor devuelto.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-15" type="checkbox"/><span>Puedo dividir un programa en dos o tres funciones.</span></label></li>
 </ul>
 <h2 id="mision-6-paradigma-funcional-recursion-y-listas">Misión 6: paradigma funcional, recursión y listas</h2>
-<p><strong>La idea.</strong> El paradigma funcional se ocupa del <strong>qué</strong> se quiere obtener y arma el programa con funciones puras: con los mismos datos de entrada dan siempre el mismo resultado y no cambian nada afuera. Una calculadora es pura. Un cajero automático no, porque modifica un saldo.</p>
-<p><strong>Recursión.</strong> Una función recursiva se llama a sí misma con un problema más chico, como las muñecas rusas: abrís una y adentro hay otra más chica, hasta llegar a la que ya no se abre. Tiene tres partes:</p>
+<blockquote>
+<p><strong>Esta misión tiene 3 sesiones de 25 minutos.</strong> Sesión 9: la idea de recursión. Sesión 10: cómo escribir una función recursiva. Sesión 11: listas. Andá despacio: la recursión cuesta a casi todos la primera vez, y es normal.</p>
+</blockquote>
+<h3 id="sesion-9-la-idea-de-recursion">Sesión 9: la idea de recursión</h3>
+<p><strong>Primero, el paradigma funcional en una frase.</strong> Hasta ahora le dijiste a la computadora <strong>cómo</strong> hacer las cosas, paso a paso. En el paradigma funcional te concentrás en <strong>qué</strong> querés obtener y armás el programa combinando funciones. Una función «pura» con los mismos datos siempre da el mismo resultado y no cambia nada afuera, como una calculadora.</p>
+<p><strong>La recursión, sin código todavía.</strong> Imaginá que estás en una fila del cine y querés saber cuántas personas hay delante tuyo. No podés ver el principio de la fila. ¿Qué hacés?</p>
+<ol>
+<li>Le preguntás a la persona de adelante: «¿cuántos hay delante tuyo?».</li>
+<li>Esa persona le pregunta a la de adelante, y así sucesivamente.</li>
+<li>La primera de la fila contesta: «ninguno, 0».</li>
+<li>Ahora la respuesta <strong>vuelve para atrás</strong>: la segunda dice «0 más yo, 1», la tercera dice «1 más yo, 2», y así hasta vos.</li>
+</ol>
+<p>Eso es recursión: <strong>resolver un problema pidiéndole a una versión más chica del mismo problema que lo resuelva</strong>, y usar esa respuesta para armar la tuya. Tiene dos piezas que no pueden faltar:</p>
 <ul>
-<li><strong>Caso base:</strong> cuando ya no hace falta seguir. Es la <strong>condición de terminación</strong>.</li>
-<li><strong>Caso recursivo:</strong> la función se llama a sí misma.</li>
-<li><strong>Progreso:</strong> cada llamada achica el problema para acercarse al caso base.</li>
+<li><strong>Caso base:</strong> el caso tan chico que se contesta directo, sin preguntar a nadie. En la fila, la primera persona. Es la <strong>condición de terminación</strong>.</li>
+<li><strong>Caso recursivo:</strong> el caso en que «pasás la pelota» a una versión más chica del problema y después usás su respuesta. En la fila, cada persona que le pregunta a la de adelante.</li>
 </ul>
+<p>Otra imagen: las muñecas rusas. Abrís una y adentro hay otra igual pero más chica; seguís abriendo hasta la que ya no se abre (caso base) y ahí terminás.</p>
+<p><strong>¿Para qué sirve?</strong> Para problemas que se pueden partir en una parte chiquita más «el mismo problema, pero más chico»: sumar los números de una lista, contar elementos, buscar algo, recorrer carpetas dentro de carpetas. Todo lo que se hace con recursión también se puede hacer con un bucle. La ventaja es que a veces el programa queda más corto y más parecido a cómo pensás el problema. Y el temario lo pide, así que hay que dominarla.</p>
+<p><strong>Ahora, en Python.</strong> Vamos a sumar los números de 1 hasta <code>n</code>. Pensalo como la fila:</p>
+<ul>
+<li>Si <code>n</code> es 0, no hay nada que sumar: la respuesta es 0 (caso base).</li>
+<li>Si no, la suma hasta <code>n</code> es <code>n</code> más la suma hasta <code>n - 1</code> (caso recursivo).</li>
+</ul>
+<div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">def suma_hasta(n):
+    if n == 0:                       # caso base: respondo directo
+        return 0
+    return n + suma_hasta(n - 1)     # caso recursivo: n más la suma de los anteriores
+
+print(suma_hasta(3))                 # 6
+</code></pre></div>
+<p><strong>Qué pasa por dentro: la bajada y la subida.</strong> Python no resuelve todo de golpe. Va anotando cada pregunta pendiente, como las personas de la fila esperando la respuesta del de adelante.</p>
+<div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code>BAJADA (cada llamada espera a la siguiente)
+suma_hasta(3) = 3 + suma_hasta(2)      ← espera
+                    suma_hasta(2) = 2 + suma_hasta(1)   ← espera
+                                        suma_hasta(1) = 1 + suma_hasta(0)   ← espera
+                                                            suma_hasta(0) = 0   ← caso base
+
+SUBIDA (las respuestas vuelven)
+suma_hasta(0) devuelve 0
+suma_hasta(1) devuelve 1 + 0 = 1
+suma_hasta(2) devuelve 2 + 1 = 3
+suma_hasta(3) devuelve 3 + 3 = 6
+</code></pre></div>
+<p><strong>Mini-misión de la sesión.</strong> Sin la computadora, dibujá la fila de <code>suma_hasta(4)</code>: escribí la bajada y la subida como arriba. ¿Cuánto da?</p>
+<p><strong>Checkpoint de la sesión</strong></p>
+<ul>
+<li class="tarea"><label><input data-id="estudio-16" type="checkbox"/><span>Puedo explicar la recursión con el ejemplo de la fila.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-17" type="checkbox"/><span>Puedo decir cuál es el caso base y cuál el caso recursivo de <code>suma_hasta</code>.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-18" type="checkbox"/><span>Puedo dibujar la bajada y la subida de una llamada chica.</span></label></li>
+</ul>
+<blockquote>
+<p><strong>Fin de la sesión 9.</strong> Descansá 5 minutos. No sigas hoy.</p>
+</blockquote>
+<h3 id="sesion-10-como-escribir-una-funcion-recursiva">Sesión 10: cómo escribir una función recursiva</h3>
+<p><strong>Receta de cuatro pasos.</strong> Siempre que tengas que escribir una función recursiva, hacé estas cuatro preguntas en orden:</p>
+<ol>
+<li><strong>¿Cuál es el caso más chico, que ya sé contestar sin pensar?</strong> Ese es el caso base.</li>
+<li><strong>¿Cómo achico el problema un paso?</strong> (<code>n - 1</code>, o la lista sin su primer elemento.)</li>
+<li><strong>¿Cómo uso la respuesta del problema más chico para armar la mía?</strong> (Sumarle <code>n</code>, multiplicarla por <code>n</code>, sumarle 1.)</li>
+<li><strong>¿Cada llamada se acerca al caso base?</strong> Si no, el programa nunca termina.</li>
+</ol>
+<p><strong>Otro ejemplo, paso a paso: la cuenta regresiva.</strong></p>
+<ol>
+<li>Caso más chico: cuando <code>n</code> llega a 0, aviso «Despegue».</li>
+<li>Achico: llamo con <code>n - 1</code>.</li>
+<li>Combino: primero muestro el número actual y después sigo con el resto.</li>
+</ol>
 <div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">def cuenta_regresiva(n):
-    if n == 0:                    # caso base: termina
+    if n == 0:
         print('Despegue')
     else:
         print(n)
-        cuenta_regresiva(n - 1)   # problema más chico
+        cuenta_regresiva(n - 1)
 
-def factorial(n):
-    if n &lt;= 1:                    # caso base
+cuenta_regresiva(3)     # imprime 3, 2, 1 y Despegue
+</code></pre></div>
+<p><strong>Otro más: el factorial.</strong> <code>factorial(4)</code> es <code>4 * 3 * 2 * 1</code>. Fijate que <code>factorial(4)</code> es <code>4 * factorial(3)</code>: el mismo problema, más chico.</p>
+<div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">def factorial(n):
+    if n == 0:                       # caso base: el factorial de 0 vale 1
         return 1
-    return n * factorial(n - 1)   # caso recursivo
+    return n * factorial(n - 1)      # caso recursivo
 </code></pre></div>
-<p><strong>Traza de <code>factorial(3)</code></strong></p>
-<div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code>factorial(3) = 3 * factorial(2)
-             = 3 * (2 * factorial(1))
-             = 3 * (2 * 1)
-             = 6
+<p><strong>¿Qué pasa si falta el caso base?</strong> La fila nunca termina: cada persona le pregunta a la de adelante, y no hay una primera que conteste. Python se cansa y da <code>RecursionError</code>. Lo mismo pasa si la llamada se aleja del caso base, por ejemplo <code>suma_hasta(n + 1)</code>.</p>
+<div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">def mal(n):
+    return n + mal(n - 1)    # no tiene caso base: nunca termina
 </code></pre></div>
-<p>Si falta el caso base, o si la llamada no se acerca a él, el programa nunca termina y Python da <code>RecursionError</code>.</p>
-<p><strong>Recursión sobre listas.</strong> Se resuelve el primer elemento y se deja el resto para la llamada recursiva.</p>
+<p><strong>Errores típicos</strong></p>
+<ul>
+<li>Olvidar el caso base.</li>
+<li>Llamar con un valor que se aleja del caso base (<code>n + 1</code> en lugar de <code>n - 1</code>).</li>
+<li>Escribir <code>print</code> donde hacía falta <code>return</code>, y que la función devuelva <code>None</code>.</li>
+<li>Mezclar la subida con la bajada: lo que está <strong>antes</strong> de la llamada recursiva se hace en la bajada; lo que está <strong>después</strong> se hace en la subida.</li>
+</ul>
+<p><strong>Mini-misión de la sesión.</strong> Escribí <code>cuenta_hasta(n)</code> con la receta de cuatro pasos: tiene que imprimir los números de 1 a <code>n</code> en orden. Pista: probá primero con la llamada antes del <code>print</code>.</p>
+<p><strong>Checkpoint de la sesión</strong></p>
+<ul>
+<li class="tarea"><label><input data-id="estudio-19" type="checkbox"/><span>Sé las cuatro preguntas de la receta.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-20" type="checkbox"/><span>Puedo escribir <code>suma_hasta</code> sin mirar.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-21" type="checkbox"/><span>Puedo explicar por qué una función sin caso base nunca termina.</span></label></li>
+</ul>
+<blockquote>
+<p><strong>Fin de la sesión 10.</strong> Descansá 5 minutos.</p>
+</blockquote>
+<h3 id="sesion-11-listas-y-funciones-sobre-listas">Sesión 11: listas y funciones sobre listas</h3>
+<p><strong>Recursión sobre una lista.</strong> La fila ahora es una lista. El problema chico es «la lista sin su primer elemento»: <code>lista[1:]</code>.</p>
+<ul>
+<li>Caso base: la lista vacía.</li>
+<li>Caso recursivo: el primer elemento, más lo que dé el resto.</li>
+</ul>
 <div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">def suma(lista):
     if lista == []:                      # caso base: lista vacía
         return 0
     return lista[0] + suma(lista[1:])    # el primero + la suma del resto
+
+print(suma([3, 5, 2]))                   # 10
 </code></pre></div>
-<p><strong>Funciones sobre listas.</strong> Crean una lista nueva sin modificar la original.</p>
+<p>Bajada y subida con <code>suma([3, 5, 2])</code>: <code>3 + suma([5, 2])</code>, que es <code>3 + (5 + suma([2]))</code>, que es <code>3 + (5 + (2 + suma([])))</code>, y como <code>suma([])</code> es 0, da <code>3 + (5 + (2 + 0)) = 10</code>.</p>
+<p><strong>Contar cuántas veces aparece un valor</strong>, con la misma receta:</p>
+<div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">def contar(lista, x):
+    if lista == []:
+        return 0
+    if lista[0] == x:
+        return 1 + contar(lista[1:], x)
+    return contar(lista[1:], x)
+</code></pre></div>
+<p><strong>Funciones sobre listas, sin recursión.</strong> Python tiene herramientas para trabajar con todos los elementos de una lista. Todas crean una lista nueva y no modifican la original.</p>
 <div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">nums = [1, 2, 3, 4, 5, 6]
 dobles = list(map(lambda x: x * 2, nums))          # [2, 4, 6, 8, 10, 12]
 pares = list(filter(lambda x: x % 2 == 0, nums))   # [2, 4, 6]
 cuadrados = [x * x for x in nums]                  # [1, 4, 9, 16, 25, 36]
 total = sum(nums)                                  # 21
 </code></pre></div>
-<p><code>lambda</code> es una función chiquita sin nombre. <code>map</code> transforma cada elemento y <code>filter</code> se queda solo con los que cumplen una condición.</p>
-<p><strong>Errores comunes</strong></p>
 <ul>
-<li>Olvidar el caso base.</li>
-<li>Llamar a la función con un valor que se aleja del caso base, por ejemplo <code>n + 1</code> cuando se cuenta hacia 0.</li>
-<li>Confundir <code>print</code> con <code>return</code> dentro de una función recursiva.</li>
+<li><code>map</code> aplica una transformación a cada elemento.</li>
+<li><code>filter</code> se queda solo con los elementos que cumplen una condición.</li>
+<li><code>lambda</code> es una función chiquita sin nombre.</li>
+<li><code>[x * x for x in nums]</code> es una comprensión de listas: otra forma, más corta, de hacer lo mismo.</li>
 </ul>
-<p><strong>Mini-misión 1.</strong> Hacé en papel la traza de <code>factorial(4)</code>.</p>
-<p><strong>Mini-misión 2.</strong> Escribí una función recursiva <code>suma_hasta(n)</code> que sume de 1 a <code>n</code>. Pensá primero cuál es su caso base.</p>
-<p><strong>Checkpoint</strong></p>
+<p><strong>Mini-misión de la sesión.</strong> Con <code>nums = [1, 2, 3, 4, 5, 6]</code>, obtené la lista de los triples y la lista de los impares.</p>
+<p><strong>Checkpoint de la sesión</strong></p>
 <ul>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-16"><span>Puedo señalar el caso base y el caso recursivo de una función.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-17"><span>Puedo explicar qué pasa si falta la condición de terminación.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-18"><span>Puedo usar <code>map</code>, <code>filter</code> o una comprensión de listas.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-22" type="checkbox"/><span>Puedo escribir la suma de una lista de forma recursiva.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-23" type="checkbox"/><span>Sé qué es el caso base cuando se trabaja con una lista.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-24" type="checkbox"/><span>Puedo usar <code>map</code>, <code>filter</code> o una comprensión de listas.</span></label></li>
 </ul>
+<blockquote>
+<p><strong>Fin de la sesión 11.</strong> Descansá 5 minutos.</p>
+</blockquote>
 <h2 id="mision-7-integracion-con-hardware-arduino-con-python">Misión 7: integración con hardware, Arduino con Python</h2>
+<blockquote>
+<p><strong>Sesiones 12 y 13 · 25 minutos cada una.</strong> La sesión 12 llega hasta digital y analógico; la sesión 13 arma el programa completo.</p>
+</blockquote>
 <p><strong>La idea.</strong> Arduino es el cuerpo (ojos y brazos: sensores, LEDs, motores) y Python es el cerebro. La librería <strong>PyFirmata</strong> es el puente: Python le manda órdenes a la placa por el cable USB y la placa le devuelve lecturas.</p>
 <p><strong>Preparación (una sola vez)</strong></p>
 <ol>
@@ -520,19 +700,23 @@ total = sum(nums)                                  # 21
 </thead>
 <tbody>
 <tr>
-<td>Digital</td>
-<td>Solo dos estados: apagado o prendido</td>
-<td>LED, pulsador</td>
-<td><code>0</code> o <code>1</code></td>
+<td data-label="Tipo">Digital</td>
+<td data-label="Qué es">Solo dos estados: apagado o prendido</td>
+<td data-label="Ejemplos">LED, pulsador</td>
+<td data-label="Valores en PyFirmata"><code>0</code> o <code>1</code></td>
 </tr>
 <tr>
-<td>Analógico</td>
-<td>Muchos valores intermedios</td>
-<td>Sensor de luz, potenciómetro</td>
-<td>De <code>0</code> a <code>1</code></td>
+<td data-label="Tipo">Analógico</td>
+<td data-label="Qué es">Muchos valores intermedios</td>
+<td data-label="Ejemplos">Sensor de luz, potenciómetro</td>
+<td data-label="Valores en PyFirmata">De <code>0</code> a <code>1</code></td>
 </tr>
 </tbody>
 </table></div>
+<p><strong>Mini-misión de la sesión.</strong> Leé la cadena <code>'d:8:o'</code> y escribí con tus palabras qué significa cada parte.</p>
+<blockquote>
+<p><strong>Fin de la sesión 12.</strong> Descansá 5 minutos. En la sesión 13 armás el programa completo.</p>
+</blockquote>
 <p><strong>Un programa completo</strong></p>
 <div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">from pyfirmata import Arduino, util
 import time
@@ -576,11 +760,14 @@ def controlar_luz(lectura, led):
 <p><strong>Mini-misión 2.</strong> Escribí una función <code>alerta(lectura)</code> que devuelva <code>True</code> si la lectura supera 0.8.</p>
 <p><strong>Checkpoint</strong></p>
 <ul>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-19"><span>Puedo explicar qué hace Arduino y qué hace Python en un proyecto.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-20"><span>Sé leer una cadena como <code>'a:0:i'</code>.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-21"><span>Puedo explicar para qué sirve el <code>Iterator</code>.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-25" type="checkbox"/><span>Puedo explicar qué hace Arduino y qué hace Python en un proyecto.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-26" type="checkbox"/><span>Sé leer una cadena como <code>'a:0:i'</code>.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-27" type="checkbox"/><span>Puedo explicar para qué sirve el <code>Iterator</code>.</span></label></li>
 </ul>
 <h2 id="mision-8-objetos-clases-y-herencia">Misión 8: objetos, clases y herencia</h2>
+<blockquote>
+<p><strong>Sesiones 14 y 15 · 25 minutos cada una.</strong> La sesión 14 llega hasta <code>self</code> y <code>__init__</code>; la sesión 15 sigue con herencia.</p>
+</blockquote>
 <p><strong>La idea.</strong> Un <strong>objeto</strong> agrupa datos (<strong>atributos</strong>) y acciones (<strong>métodos</strong>) en una sola cosa, igual que una pieza de LEGO. Una <strong>clase</strong> es el molde: define cómo son todos los objetos de ese tipo. El molde de galletitas es la clase y cada galletita es un objeto.</p>
 <div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">class Ventilador:
     def __init__(self, nombre):
@@ -608,6 +795,10 @@ print(v1.estado())                    # Sala ON
 <li><code>__init__</code> es el método especial que se ejecuta al crear el objeto: arma sus atributos iniciales.</li>
 <li><code>self</code> es el objeto mismo. Se escribe como primer parámetro en cada método.</li>
 </ul>
+<p><strong>Mini-misión de la sesión.</strong> Escribí la clase <code>Sensor</code> con los atributos <code>nombre</code> y <code>valor</code> (que arranca en 0), y los métodos <code>leer(nuevo_valor)</code> y <code>describir()</code>.</p>
+<blockquote>
+<p><strong>Fin de la sesión 14.</strong> Descansá 5 minutos. En la sesión 15 seguís con herencia.</p>
+</blockquote>
 <p><strong>Herencia.</strong> Una clase hija aprovecha todo lo de una clase madre y le suma lo suyo, como un hijo que hereda rasgos y tiene los propios.</p>
 <div class="codigo"><button type="button" class="copiar" aria-label="Copiar código">Copiar</button><pre><code class="language-python">class Dispositivo:
     def __init__(self, nombre):
@@ -638,37 +829,36 @@ v.subir_velocidad()                     # método propio
 <li>Confundir la clase (el molde) con el objeto (la pieza).</li>
 <li>Olvidar <code>super().__init__(...)</code> en la clase hija.</li>
 </ul>
-<p><strong>Mini-misión 1.</strong> Escribí la clase <code>Sensor</code> con los atributos <code>nombre</code> y <code>valor</code> (que arranca en 0), y los métodos <code>leer(nuevo_valor)</code> y <code>describir()</code>.</p>
-<p><strong>Mini-misión 2.</strong> Escribí la clase <code>Calefactor</code> que herede de <code>Dispositivo</code> y tenga un atributo propio <code>potencia</code>.</p>
+<p><strong>Mini-misión de la sesión.</strong> Escribí la clase <code>Calefactor</code> que herede de <code>Dispositivo</code> y tenga un atributo propio <code>potencia</code>.</p>
 <p><strong>Checkpoint</strong></p>
 <ul>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-22"><span>Puedo explicar la diferencia entre clase y objeto.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-23"><span>Puedo escribir una clase con atributos y métodos.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-24"><span>Puedo crear una clase hija que herede de otra.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-28" type="checkbox"/><span>Puedo explicar la diferencia entre clase y objeto.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-29" type="checkbox"/><span>Puedo escribir una clase con atributos y métodos.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-30" type="checkbox"/><span>Puedo crear una clase hija que herede de otra.</span></label></li>
 </ul>
 <h2 id="checklist-final-y-consejos-para-la-mesa">Checklist final y consejos para la mesa</h2>
 <p>Antes de rendir, tildá lo que ya sabés hacer sin ayuda.</p>
 <p><strong>Bloque 1: algoritmos e imperativa</strong></p>
 <ul>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-25"><span>Explico qué es un algoritmo, y escribo precondición y postcondición de una función.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-26"><span>Distingo software libre de propietario.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-27"><span>Calculo expresiones y hago trazas de estado.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-28"><span>Escribo if/elif/else, for y while.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-29"><span>Recorro listas y calculo promedio, mayor y cantidades.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-30"><span>Escribo funciones con parámetros y return, y modularizo un programa.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-31" type="checkbox"/><span>Explico qué es un algoritmo, y escribo precondición y postcondición de una función.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-32" type="checkbox"/><span>Distingo software libre de propietario.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-33" type="checkbox"/><span>Calculo expresiones y hago trazas de estado.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-34" type="checkbox"/><span>Escribo if/elif/else, for y while.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-35" type="checkbox"/><span>Recorro listas y calculo promedio, mayor y cantidades.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-36" type="checkbox"/><span>Escribo funciones con parámetros y return, y modularizo un programa.</span></label></li>
 </ul>
 <p><strong>Bloque 2: funcional y Arduino</strong></p>
 <ul>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-31"><span>Señalo el caso base y el caso recursivo de una función.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-32"><span>Hago la traza de una recursión chica.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-33"><span>Uso map, filter o comprensiones de listas.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-34"><span>Explico qué hace Arduino y qué hace Python con PyFirmata.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-37" type="checkbox"/><span>Señalo el caso base y el caso recursivo de una función.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-38" type="checkbox"/><span>Hago la traza de una recursión chica.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-39" type="checkbox"/><span>Uso map, filter o comprensiones de listas.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-40" type="checkbox"/><span>Explico qué hace Arduino y qué hace Python con PyFirmata.</span></label></li>
 </ul>
 <p><strong>Bloque 3: objetos</strong></p>
 <ul>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-35"><span>Explico clase, objeto, atributo, método y mensaje.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-36"><span>Escribo una clase con <code>__init__</code> y dos métodos.</span></label></li>
-<li class="tarea"><label><input type="checkbox" data-id="estudio-37"><span>Escribo una clase hija que hereda de otra.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-41" type="checkbox"/><span>Explico clase, objeto, atributo, método y mensaje.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-42" type="checkbox"/><span>Escribo una clase con <code>__init__</code> y dos métodos.</span></label></li>
+<li class="tarea"><label><input data-id="estudio-43" type="checkbox"/><span>Escribo una clase hija que hereda de otra.</span></label></li>
 </ul>
 <p><strong>Consejos para el día de la mesa</strong></p>
 <ul>
@@ -689,120 +879,120 @@ v.subir_velocidad()                     # método propio
 </thead>
 <tbody>
 <tr>
-<td>Algoritmo</td>
-<td>Lista de pasos ordenados, claros y finitos que resuelve un problema</td>
+<td data-label="Término">Algoritmo</td>
+<td data-label="Qué significa">Lista de pasos ordenados, claros y finitos que resuelve un problema</td>
 </tr>
 <tr>
-<td>Programa</td>
-<td>Algoritmo escrito en un lenguaje que la computadora entiende</td>
+<td data-label="Término">Programa</td>
+<td data-label="Qué significa">Algoritmo escrito en un lenguaje que la computadora entiende</td>
 </tr>
 <tr>
-<td>Software libre</td>
-<td>Programa que se puede usar, estudiar, modificar y compartir</td>
+<td data-label="Término">Software libre</td>
+<td data-label="Qué significa">Programa que se puede usar, estudiar, modificar y compartir</td>
 </tr>
 <tr>
-<td>Software propietario</td>
-<td>Programa de código cerrado, que se usa bajo las condiciones de su dueño</td>
+<td data-label="Término">Software propietario</td>
+<td data-label="Qué significa">Programa de código cerrado, que se usa bajo las condiciones de su dueño</td>
 </tr>
 <tr>
-<td>Precondición</td>
-<td>Lo que debe cumplirse antes de empezar</td>
+<td data-label="Término">Precondición</td>
+<td data-label="Qué significa">Lo que debe cumplirse antes de empezar</td>
 </tr>
 <tr>
-<td>Postcondición</td>
-<td>Lo que queda garantizado al terminar</td>
+<td data-label="Término">Postcondición</td>
+<td data-label="Qué significa">Lo que queda garantizado al terminar</td>
 </tr>
 <tr>
-<td>Variable</td>
-<td>Caja con nombre donde se guarda un dato</td>
+<td data-label="Término">Variable</td>
+<td data-label="Qué significa">Caja con nombre donde se guarda un dato</td>
 </tr>
 <tr>
-<td>Tipo de dato</td>
-<td>Clase de valor que guarda una variable: <code>int</code>, <code>float</code>, <code>str</code>, <code>bool</code></td>
+<td data-label="Término">Tipo de dato</td>
+<td data-label="Qué significa">Clase de valor que guarda una variable: <code>int</code>, <code>float</code>, <code>str</code>, <code>bool</code></td>
 </tr>
 <tr>
-<td>Expresión</td>
-<td>Combinación de valores y operadores que produce un valor</td>
+<td data-label="Término">Expresión</td>
+<td data-label="Qué significa">Combinación de valores y operadores que produce un valor</td>
 </tr>
 <tr>
-<td>Estado</td>
-<td>Valores de todas las variables en un momento dado</td>
+<td data-label="Término">Estado</td>
+<td data-label="Qué significa">Valores de todas las variables en un momento dado</td>
 </tr>
 <tr>
-<td>Secuencia</td>
-<td>Instrucciones ejecutadas una detrás de otra</td>
+<td data-label="Término">Secuencia</td>
+<td data-label="Qué significa">Instrucciones ejecutadas una detrás de otra</td>
 </tr>
 <tr>
-<td>Selección</td>
-<td>Decidir entre caminos con <code>if</code>, <code>elif</code> y <code>else</code></td>
+<td data-label="Término">Selección</td>
+<td data-label="Qué significa">Decidir entre caminos con <code>if</code>, <code>elif</code> y <code>else</code></td>
 </tr>
 <tr>
-<td>Iteración</td>
-<td>Repetir con <code>for</code> o <code>while</code></td>
+<td data-label="Término">Iteración</td>
+<td data-label="Qué significa">Repetir con <code>for</code> o <code>while</code></td>
 </tr>
 <tr>
-<td>Arreglo o lista</td>
-<td>Fila de datos numerados desde el 0</td>
+<td data-label="Término">Arreglo o lista</td>
+<td data-label="Qué significa">Fila de datos numerados desde el 0</td>
 </tr>
 <tr>
-<td>Función</td>
-<td>Bloque con nombre que recibe parámetros y devuelve un resultado</td>
+<td data-label="Término">Función</td>
+<td data-label="Qué significa">Bloque con nombre que recibe parámetros y devuelve un resultado</td>
 </tr>
 <tr>
-<td>Parámetro</td>
-<td>Nombre que recibe un dato en la definición de una función</td>
+<td data-label="Término">Parámetro</td>
+<td data-label="Qué significa">Nombre que recibe un dato en la definición de una función</td>
 </tr>
 <tr>
-<td>Argumento</td>
-<td>Valor concreto con el que se llama a una función</td>
+<td data-label="Término">Argumento</td>
+<td data-label="Qué significa">Valor concreto con el que se llama a una función</td>
 </tr>
 <tr>
-<td>Modularización</td>
-<td>Dividir un programa en piezas chicas y reutilizables</td>
+<td data-label="Término">Modularización</td>
+<td data-label="Qué significa">Dividir un programa en piezas chicas y reutilizables</td>
 </tr>
 <tr>
-<td>Paradigma funcional</td>
-<td>Programar combinando funciones puras</td>
+<td data-label="Término">Paradigma funcional</td>
+<td data-label="Qué significa">Programar combinando funciones puras</td>
 </tr>
 <tr>
-<td>Recursión</td>
-<td>Función que se llama a sí misma con un problema más chico</td>
+<td data-label="Término">Recursión</td>
+<td data-label="Qué significa">Función que se llama a sí misma con un problema más chico</td>
 </tr>
 <tr>
-<td>Caso base</td>
-<td>Condición de terminación de una función recursiva</td>
+<td data-label="Término">Caso base</td>
+<td data-label="Qué significa">Condición de terminación de una función recursiva</td>
 </tr>
 <tr>
-<td>Arduino</td>
-<td>Placa electrónica que lee sensores y controla dispositivos</td>
+<td data-label="Término">Arduino</td>
+<td data-label="Qué significa">Placa electrónica que lee sensores y controla dispositivos</td>
 </tr>
 <tr>
-<td>PyFirmata</td>
-<td>Librería que permite controlar un Arduino desde Python</td>
+<td data-label="Término">PyFirmata</td>
+<td data-label="Qué significa">Librería que permite controlar un Arduino desde Python</td>
 </tr>
 <tr>
-<td>Objeto</td>
-<td>Cosa que agrupa atributos y métodos</td>
+<td data-label="Término">Objeto</td>
+<td data-label="Qué significa">Cosa que agrupa atributos y métodos</td>
 </tr>
 <tr>
-<td>Clase</td>
-<td>Molde que define cómo son los objetos de un tipo</td>
+<td data-label="Término">Clase</td>
+<td data-label="Qué significa">Molde que define cómo son los objetos de un tipo</td>
 </tr>
 <tr>
-<td>Atributo</td>
-<td>Dato propio de un objeto</td>
+<td data-label="Término">Atributo</td>
+<td data-label="Qué significa">Dato propio de un objeto</td>
 </tr>
 <tr>
-<td>Método</td>
-<td>Acción que sabe hacer un objeto</td>
+<td data-label="Término">Método</td>
+<td data-label="Qué significa">Acción que sabe hacer un objeto</td>
 </tr>
 <tr>
-<td>Mensaje</td>
-<td>Pedido que se le hace a un objeto para que ejecute un método</td>
+<td data-label="Término">Mensaje</td>
+<td data-label="Qué significa">Pedido que se le hace a un objeto para que ejecute un método</td>
 </tr>
 <tr>
-<td>Herencia</td>
-<td>Una clase hija aprovecha los atributos y métodos de una clase madre</td>
+<td data-label="Término">Herencia</td>
+<td data-label="Qué significa">Una clase hija aprovecha los atributos y métodos de una clase madre</td>
 </tr>
 </tbody>
 </table></div>
@@ -810,7 +1000,7 @@ v.subir_velocidad()                     # método propio
 </div>
 <footer class="pie">
   <p><strong>Escuela Industrial N°9 "15 de Noviembre"</strong> · El Calafate, Santa Cruz</p>
-  <p>Taller de Programación · 3° 1° ACPI · Prof. Pablo Limardo – ACPI</p>
+  <p>Taller de Programación · 3° 1° ACPI · Prof. Pablo Limardo – Jefatura ACPI</p>
 </footer>
 </body>
 </html>
