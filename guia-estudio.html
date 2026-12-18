@@ -546,6 +546,39 @@ print(estado, bomba_encendida(estado))    # VACIO True
 <li><strong>Caso recursivo:</strong> el caso en que «pasás la pelota» a una versión más chica del problema y después usás su respuesta. En la fila, cada persona que le pregunta a la de adelante.</li>
 </ul>
 <p>Otra imagen: las muñecas rusas. Abrís una y adentro hay otra igual pero más chica; seguís abriendo hasta la que ya no se abre (caso base) y ahí terminás.</p>
+<p><strong>¿No es simplemente repetir? Casi, pero con una diferencia clave.</strong> Que la función se llame a sí misma es el <strong>mecanismo</strong>. Pero no repite <em>el mismo trabajo</em>: cada llamada hace una parte chiquita y le deja el resto a una llamada con un problema <strong>más chico</strong>. Después, las respuestas se combinan. Compará las dos formas de sumar de 1 a 3:</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th></th>
+<th>Con un bucle</th>
+<th>Con recursión</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="">Cómo piensa</td>
+<td data-label="Con un bucle">Repite el mismo paso y va acumulando en una variable</td>
+<td data-label="Con recursión">Dice «la suma hasta 3 es 3 más la suma hasta 2» y delega el resto</td>
+</tr>
+<tr>
+<td data-label="">Quién guarda el total</td>
+<td data-label="Con un bucle">Una variable (<code>total</code>)</td>
+<td data-label="Con recursión">Las llamadas que quedan esperando</td>
+</tr>
+<tr>
+<td data-label="">Cuántas veces se repite</td>
+<td data-label="Con un bucle">Lo decide la condición del bucle</td>
+<td data-label="Con recursión">Lo decide el caso base: se para cuando el problema ya no se puede achicar</td>
+</tr>
+<tr>
+<td data-label="">Cuándo para</td>
+<td data-label="Con un bucle">Cuando la condición del <code>while</code> o el <code>for</code> se termina</td>
+<td data-label="Con recursión">Cuando llega al caso base</td>
+</tr>
+</tbody>
+</table></div>
+<p>La cantidad de vueltas no la fijás vos de antemano: depende del dato. <code>suma_hasta(3)</code> se llama 4 veces y <code>suma_hasta(10)</code>, 11 veces. Por eso lo que importa es el <strong>caso base</strong> y que cada llamada <strong>achique</strong> el problema.</p>
 <p><strong>¿Para qué sirve?</strong> Para problemas que se pueden partir en una parte chiquita más «el mismo problema, pero más chico»: sumar los números de una lista, contar elementos, buscar algo, recorrer carpetas dentro de carpetas. Todo lo que se hace con recursión también se puede hacer con un bucle. La ventaja es que a veces el programa queda más corto y más parecido a cómo pensás el problema. Y el temario lo pide, así que hay que dominarla.</p>
 <p><strong>Ahora, en Python.</strong> Vamos a sumar los números de 1 hasta <code>n</code>. Pensalo como la fila:</p>
 <ul>
